@@ -1,0 +1,2126 @@
+[
+{
+"owner": "nfl2k5_boot_logo",
+"kind": "code",
+"size": 690,
+"align": 16,
+"va": 21733376,
+"raw": 12021760
+},
+{
+"owner": "nfl2k5_scorebug_runtime",
+"kind": "data",
+"size": 128,
+"align": 16,
+"va": 21737472,
+"raw": 12025856
+},
+{
+"owner": "nfl2k5_defensive_try",
+"kind": "code",
+"size": 1440,
+"align": 16,
+"va": 21735488,
+"raw": 12023872
+},
+{
+"owner": "nfl2k5_defensive_try",
+"kind": "data",
+"size": 1040,
+"align": 16,
+"va": 21737600,
+"raw": 12025984
+},
+{
+"owner": "nfl2k5_momentum",
+"kind": "code",
+"size": 1408,
+"align": 16,
+"va": 21860352,
+"raw": 12095488
+},
+{
+"owner": "nfl2k5_momentum",
+"kind": "data",
+"size": 2064,
+"align": 16,
+"va": 21738640,
+"raw": 12027024
+},
+{
+"owner": "nfl2k5_zone_drop",
+"kind": "code",
+"size": 80,
+"align": 16,
+"va": 21861760,
+"raw": 12096896
+},
+{
+"owner": "nfl2k5_abilities_runtime",
+"kind": "code",
+"size": 1344,
+"align": 16,
+"va": 21864448,
+"raw": 12099584,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_accelerated_clock",
+"kind": "code",
+"size": 1024,
+"align": 16,
+"va": 21865792,
+"raw": 12100928,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_accelerated_clock",
+"kind": "data",
+"size": 4,
+"align": 4,
+"va": 21962752,
+"raw": 12197888,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_accelerated_clock",
+"kind": "read_only",
+"size": 8,
+"align": 4,
+"va": 22048768,
+"raw": 12283904,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_anniversary_kickoff",
+"kind": "code",
+"size": 3584,
+"align": 16,
+"va": 21866816,
+"raw": 12101952,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_anniversary_kickoff",
+"kind": "data",
+"size": 736,
+"align": 16,
+"va": 21962768,
+"raw": 12197904,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_calendar",
+"kind": "code",
+"size": 1024,
+"align": 16,
+"va": 21870400,
+"raw": 12105536,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_calendar",
+"kind": "read_only",
+"size": 2048,
+"align": 16,
+"va": 22048784,
+"raw": 12283920,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_camera",
+"kind": "code",
+"size": 864,
+"align": 16,
+"va": 21871424,
+"raw": 12106560,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_camera",
+"kind": "read_only",
+"size": 320,
+"align": 16,
+"va": 22050832,
+"raw": 12285968,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coin_defer",
+"kind": "code",
+"size": 384,
+"align": 16,
+"va": 21872288,
+"raw": 12107424,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coin_defer",
+"kind": "data",
+"size": 4,
+"align": 4,
+"va": 21963504,
+"raw": 12198640,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coin_defer",
+"kind": "read_only",
+"size": 128,
+"align": 4,
+"va": 22051152,
+"raw": 12286288,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coverage_slider",
+"kind": "code",
+"size": 16,
+"align": 16,
+"va": 21872672,
+"raw": 12107808,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coverage_trail",
+"kind": "code",
+"size": 640,
+"align": 16,
+"va": 21872688,
+"raw": 12107824,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_money_downs",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 21873328,
+"raw": 12108464,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_scrambles",
+"kind": "code",
+"size": 128,
+"align": 16,
+"va": 21875376,
+"raw": 12110512,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_scrambles",
+"kind": "read_only",
+"size": 4,
+"align": 4,
+"va": 22051280,
+"raw": 12286416,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_decided_clock",
+"kind": "code",
+"size": 384,
+"align": 16,
+"va": 21875504,
+"raw": 12110640,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_decided_clock",
+"kind": "read_only",
+"size": 8,
+"align": 4,
+"va": 22051284,
+"raw": 12286420,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_deep_zone",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 21875888,
+"raw": 12111024,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_deep_zone",
+"kind": "data",
+"size": 256,
+"align": 16,
+"va": 21963520,
+"raw": 12198656,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_defensive_try_stats",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 21877936,
+"raw": 12113072,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_defensive_try_stats",
+"kind": "read_only",
+"size": 4096,
+"align": 16,
+"va": 22051296,
+"raw": 12286432,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_era_rules",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 21879984,
+"raw": 12115120,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_era_rules",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 21963776,
+"raw": 12198912,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_era_rules",
+"kind": "read_only",
+"size": 2176,
+"align": 16,
+"va": 22055392,
+"raw": 12290528,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_espn25_more_moments",
+"kind": "code",
+"size": 2560,
+"align": 16,
+"va": 21882032,
+"raw": 12117168,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_espn25_more_moments",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 21963792,
+"raw": 12198928,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_autosave",
+"kind": "code",
+"size": 1536,
+"align": 16,
+"va": 21884592,
+"raw": 12119728,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_autosave",
+"kind": "data",
+"size": 128,
+"align": 16,
+"va": 21963808,
+"raw": 12198944,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_autosave",
+"kind": "read_only",
+"size": 512,
+"align": 16,
+"va": 22057568,
+"raw": 12292704,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_edit_player",
+"kind": "read_only",
+"size": 704,
+"align": 16,
+"va": 22058080,
+"raw": 12293216,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_historic_teams_quick_game",
+"kind": "code",
+"size": 1280,
+"align": 16,
+"va": 21886128,
+"raw": 12121264,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_historic_teams_quick_game",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 21963936,
+"raw": 12199072,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_my_career",
+"kind": "data",
+"size": 4096,
+"align": 16,
+"va": 21963952,
+"raw": 12199088,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_squad_screen",
+"kind": "code",
+"size": 4096,
+"align": 16,
+"va": 21895600,
+"raw": 12130736,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_squad_screen",
+"kind": "data",
+"size": 256,
+"align": 16,
+"va": 21968048,
+"raw": 12203184,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_spy",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 21899696,
+"raw": 12134832,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_spy",
+"kind": "data",
+"size": 768,
+"align": 16,
+"va": 21968304,
+"raw": 12203440,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_spy",
+"kind": "read_only",
+"size": 512,
+"align": 16,
+"va": 22058784,
+"raw": 12293920,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_roster_storage",
+"kind": "code",
+"size": 82,
+"align": 16,
+"va": 21901744,
+"raw": 12136880,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_scramble_tuning",
+"kind": "code",
+"size": 160,
+"align": 16,
+"va": 21901840,
+"raw": 12136976,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_screen_hooks",
+"kind": "code",
+"size": 640,
+"align": 16,
+"va": 21902000,
+"raw": 12137136,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_stock_books",
+"kind": "code",
+"size": 1536,
+"align": 16,
+"va": 21902640,
+"raw": 12137776,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_team_logo_swap",
+"kind": "read_only",
+"size": 64,
+"align": 4,
+"va": 22059296,
+"raw": 12294432,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_weekly_prep",
+"kind": "code",
+"size": 1536,
+"align": 16,
+"va": 21904176,
+"raw": 12139312,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_widescreen_menus",
+"kind": "code",
+"size": 128,
+"align": 16,
+"va": 21905712,
+"raw": 12140848,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_roster_arena_growth",
+"kind": "code",
+"size": 8192,
+"align": 16,
+"va": 21905840,
+"raw": 12140976,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_honors",
+"kind": "code",
+"size": 2560,
+"align": 16,
+"va": 21887408,
+"raw": 12122544,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coach_ai",
+"kind": "code",
+"size": 5120,
+"align": 16,
+"va": 21889968,
+"raw": 12125104,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moment_coaches",
+"kind": "code",
+"size": 512,
+"align": 16,
+"va": 21895088,
+"raw": 12130224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_my_career",
+"kind": "code",
+"size": 20480,
+"align": 16,
+"va": 21914032,
+"raw": 12149168,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_scorebug_runtime",
+"kind": "code",
+"size": 6336,
+"align": 16,
+"va": 21934512,
+"raw": 12169648,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_k128",
+"kind": "code",
+"size": 1536,
+"align": 16,
+"va": 21940848,
+"raw": 12175984,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_period_goalposts",
+"kind": "read_only",
+"size": 32,
+"align": 4,
+"va": 22059360,
+"raw": 12294496,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_champions",
+"kind": "code",
+"size": 5632,
+"align": 16,
+"va": 21942384,
+"raw": 12177520,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_classic_teams",
+"kind": "read_only",
+"size": 288,
+"align": 16,
+"va": 22059392,
+"raw": 12294528,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_hair_styles",
+"kind": "code",
+"size": 768,
+"align": 16,
+"va": 21948016,
+"raw": 12183152,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_db_ball_play",
+"kind": "code",
+"size": 256,
+"align": 16,
+"va": 21948784,
+"raw": 12183920,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_play_art_routes",
+"kind": "code",
+"size": 576,
+"align": 16,
+"va": 21949040,
+"raw": 12184176,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_team_number_scale",
+"kind": "code",
+"size": 624,
+"align": 16,
+"va": 21949616,
+"raw": 12184752,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_run_blocking",
+"kind": "code",
+"size": 160,
+"align": 16,
+"va": 21950240,
+"raw": 12185376,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_accuracy",
+"kind": "code",
+"size": 448,
+"align": 16,
+"va": 21950400,
+"raw": 12185536,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_formation_art_spacing",
+"kind": "code",
+"size": 1024,
+"align": 16,
+"va": 21950848,
+"raw": 12185984,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_force_out",
+"kind": "code",
+"size": 96,
+"align": 16,
+"va": 21951872,
+"raw": 12187008,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_front_office_delegation",
+"kind": "code",
+"size": 832,
+"align": 16,
+"va": 21951968,
+"raw": 12187104,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_front_office_delegation",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 21969072,
+"raw": 12204208,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_injuries",
+"kind": "code",
+"size": 48,
+"align": 16,
+"va": 21952800,
+"raw": 12187936,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_ball_carrier_ai",
+"kind": "code",
+"size": 176,
+"align": 16,
+"va": 21952848,
+"raw": 12187984,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_star_retention",
+"kind": "code",
+"size": 64,
+"align": 16,
+"va": 21953024,
+"raw": 12188160,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_star_career",
+"kind": "code",
+"size": 2080,
+"align": 16,
+"va": 21953088,
+"raw": 12188224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_star_career",
+"kind": "data",
+"size": 4096,
+"align": 16,
+"va": 21969088,
+"raw": 12204224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_money_downs_late",
+"kind": "code",
+"size": 400,
+"align": 16,
+"va": 21955168,
+"raw": 12190304,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_money_downs_late_state",
+"kind": "data",
+"size": 8,
+"align": 4,
+"va": 21973184,
+"raw": 12208320,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_draft_clock",
+"kind": "code",
+"size": 608,
+"align": 16,
+"va": 21955568,
+"raw": 12190704,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_weekly_progression",
+"kind": "code",
+"size": 608,
+"align": 16,
+"va": 21956176,
+"raw": 12191312,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_player_progress_screen",
+"kind": "code",
+"size": 4096,
+"align": 16,
+"va": 21956784,
+"raw": 12191920,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_player_progress_screen",
+"kind": "data",
+"size": 34336,
+"align": 16,
+"va": 21973200,
+"raw": 12208336,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_contract_college_guard",
+"kind": "code",
+"size": 32,
+"align": 16,
+"va": 21960880,
+"raw": 12196016,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_cb_tackles",
+"kind": "code",
+"size": 256,
+"align": 16,
+"va": 21960912,
+"raw": 12196048,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_clock_led",
+"kind": "code",
+"size": 576,
+"align": 16,
+"va": 21961168,
+"raw": 12196304,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_third_down",
+"kind": "code",
+"size": 192,
+"align": 16,
+"va": 21961744,
+"raw": 12196880,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_return_coverage",
+"kind": "code",
+"size": 192,
+"align": 16,
+"va": 21961936,
+"raw": 12197072,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_pass_protection",
+"kind": "code",
+"size": 352,
+"align": 16,
+"va": 21962128,
+"raw": 12197264,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_pass_rush_stats",
+"kind": "code",
+"size": 4096,
+"align": 16,
+"va": 22069248,
+"raw": 12304384,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_pass_rush_stats",
+"kind": "data",
+"size": 1152,
+"align": 16,
+"va": 22007536,
+"raw": 12242672,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_pass_rush_stats",
+"kind": "read_only",
+"size": 4096,
+"align": 16,
+"va": 22059680,
+"raw": 12294816,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_module_loader",
+"kind": "code",
+"size": 256,
+"align": 16,
+"va": 21962480,
+"raw": 12197616,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_module_loader",
+"kind": "data",
+"size": 32,
+"align": 16,
+"va": 22008688,
+"raw": 12243824,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_preseason_warning",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 22008720,
+"raw": 12243856,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_rb_injuries",
+"kind": "code",
+"size": 640,
+"align": 16,
+"va": 22073344,
+"raw": 12308480,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_realism",
+"kind": "code",
+"size": 896,
+"align": 16,
+"va": 22073984,
+"raw": 12309120,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_realism",
+"kind": "data",
+"size": 16,
+"align": 4,
+"va": 22008736,
+"raw": 12243872,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_footer",
+"kind": "code",
+"size": 4096,
+"align": 16,
+"va": 22074880,
+"raw": 12310016,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_footer",
+"kind": "data",
+"size": 64,
+"align": 16,
+"va": 22008752,
+"raw": 12243888,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_history",
+"kind": "code",
+"size": 16384,
+"align": 16,
+"va": 22078976,
+"raw": 12314112,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_history_screen",
+"kind": "code",
+"size": 22528,
+"align": 16,
+"va": 22095360,
+"raw": 12330496,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_history_screen",
+"kind": "data",
+"size": 64,
+"align": 16,
+"va": 22008816,
+"raw": 12243952,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_history_screen",
+"kind": "read_only",
+"size": 45056,
+"align": 16,
+"va": 22351872,
+"raw": 12587008,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_standings_records",
+"kind": "code",
+"size": 2304,
+"align": 16,
+"va": 22396928,
+"raw": 12632064,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_standings_records",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 22008880,
+"raw": 12244016,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_passer_iq",
+"kind": "code",
+"size": 256,
+"align": 16,
+"va": 22399232,
+"raw": 12634368,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_passer_iq",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 22008896,
+"raw": 12244032,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_clock2",
+"kind": "code",
+"size": 1152,
+"align": 16,
+"va": 22399488,
+"raw": 12634624,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_protection_calls",
+"kind": "code",
+"size": 288,
+"align": 16,
+"va": 22400640,
+"raw": 12635776,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_protection_calls",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 22008912,
+"raw": 12244048,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_audible_legend",
+"kind": "code",
+"size": 1280,
+"align": 16,
+"va": 22400928,
+"raw": 12636064,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_lineup_roles",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 22402208,
+"raw": 12637344,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_intro_autoskip",
+"kind": "code",
+"size": 64,
+"align": 16,
+"va": 22404256,
+"raw": 12639392,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_injured_reserve",
+"kind": "code",
+"size": 6144,
+"align": 16,
+"va": 22404320,
+"raw": 12639456,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_injured_reserve",
+"kind": "data",
+"size": 5312,
+"align": 16,
+"va": 22008928,
+"raw": 12244064,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_rookie_faces_hair",
+"kind": "code",
+"size": 2176,
+"align": 16,
+"va": 22410464,
+"raw": 12645600,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_offset_toss",
+"kind": "code",
+"size": 176,
+"align": 16,
+"va": 22412640,
+"raw": 12647776,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_gadget_proof",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 22148736,
+"raw": 12383872,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_gadget_proof",
+"kind": "read_only",
+"size": 12800,
+"align": 16,
+"va": 22150784,
+"raw": 12385920,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_backfield_cards",
+"kind": "code",
+"size": 176,
+"align": 16,
+"va": 22163584,
+"raw": 12398720,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_qb_injuries",
+"kind": "code",
+"size": 16384,
+"align": 4096,
+"va": 22413312,
+"raw": 12648448,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_franchise_ownership",
+"kind": "code",
+"size": 4096,
+"align": 16,
+"va": 22183936,
+"raw": 12419072,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_modern_numbers",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22216704,
+"raw": 12451840,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sportscenter_news",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22228992,
+"raw": 12464128,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_room",
+"kind": "code",
+"size": 12288,
+"align": 4096,
+"va": 22188032,
+"raw": 12423168,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_trades",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22200320,
+"raw": 12435456,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_helmet_side_numbers",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22204416,
+"raw": 12439552,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_trades",
+"kind": "code",
+"size": 8192,
+"align": 4096,
+"va": 22208512,
+"raw": 12443648,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_outcomes",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22233088,
+"raw": 12468224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_team_building_pace",
+"kind": "code",
+"size": 28672,
+"align": 4096,
+"va": 22237184,
+"raw": 12472320,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_kick_range",
+"kind": "code",
+"size": 192,
+"align": 16,
+"va": 22429696,
+"raw": 12664832,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_long_fg",
+"kind": "code",
+"size": 320,
+"align": 16,
+"va": 22429888,
+"raw": 12665024,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_outcomes_r3",
+"kind": "code",
+"size": 288,
+"align": 16,
+"va": 22430208,
+"raw": 12665344,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_sim_outcomes_state",
+"kind": "data",
+"size": 4096,
+"align": 4096,
+"va": 22269952,
+"raw": 12505088,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_trades_state",
+"kind": "data",
+"size": 4096,
+"align": 4096,
+"va": 22274048,
+"raw": 12509184,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_helmet_side_numbers_state",
+"kind": "data",
+"size": 4096,
+"align": 4096,
+"va": 22278144,
+"raw": 12513280,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_gadget_proof_state",
+"kind": "data",
+"size": 4096,
+"align": 4096,
+"va": 22282240,
+"raw": 12517376,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_room_tail",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22286336,
+"raw": 12521472,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_classic_crowd",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22224896,
+"raw": 12460032,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_awards",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22220800,
+"raw": 12455936,
+"owner_offset": 0
+},
+{
+"owner": "s47comp_picks",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22306816,
+"raw": 12541952,
+"owner_offset": 0
+},
+{
+"owner": "s47comp_picks_state",
+"kind": "data",
+"size": 4096,
+"align": 4096,
+"va": 22310912,
+"raw": 12546048,
+"owner_offset": 0
+},
+{
+"owner": "s47art_alt_field",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22298624,
+"raw": 12533760,
+"owner_offset": 0
+},
+{
+"owner": "s47art_captain_patch",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22302720,
+"raw": 12537856,
+"owner_offset": 0
+},
+{
+"owner": "s47mynfl_captains",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22335488,
+"raw": 12570624,
+"owner_offset": 0
+},
+{
+"owner": "s47int_tail",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22347776,
+"raw": 12582912,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_injured_reserve_screen",
+"kind": "code",
+"size": 8192,
+"align": 4096,
+"va": 22290432,
+"raw": 12525568,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_squad_page",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22339584,
+"raw": 12574720,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_injured_reserve_screen_state",
+"kind": "data",
+"size": 64,
+"align": 16,
+"va": 22014240,
+"raw": 12249376,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_stadium_sound",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22343680,
+"raw": 12578816,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_stadium_sound_state",
+"kind": "data",
+"size": 160,
+"align": 16,
+"va": 22014304,
+"raw": 12249440,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_places",
+"kind": "code",
+"size": 384,
+"align": 16,
+"va": 22430496,
+"raw": 12665632,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_places_state",
+"kind": "data",
+"size": 160,
+"align": 16,
+"va": 22014464,
+"raw": 12249600,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_practice_club_lock",
+"kind": "code",
+"size": 160,
+"align": 16,
+"va": 22430880,
+"raw": 12666016,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_two_minute_drill",
+"kind": "code",
+"size": 1680,
+"align": 16,
+"va": 22431040,
+"raw": 12666176,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_two_minute_drill_state",
+"kind": "data",
+"size": 64,
+"align": 16,
+"va": 22014624,
+"raw": 12249760,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_passer_rules",
+"kind": "code",
+"size": 1600,
+"align": 16,
+"va": 22432720,
+"raw": 12667856,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_cpu_passer_rules",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 22014688,
+"raw": 12249824,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_carrier_burst",
+"kind": "code",
+"size": 144,
+"align": 16,
+"va": 22434320,
+"raw": 12669456,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_person_runs",
+"kind": "code",
+"size": 384,
+"align": 16,
+"va": 22434464,
+"raw": 12669600,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_line_play",
+"kind": "code",
+"size": 320,
+"align": 16,
+"va": 22434848,
+"raw": 12669984,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_guardian_cap_nxt",
+"kind": "code",
+"size": 1024,
+"align": 16,
+"va": 22435168,
+"raw": 12670304,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_equipment_pieces",
+"kind": "code",
+"size": 1152,
+"align": 16,
+"va": 22436192,
+"raw": 12671328,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_hair_pieces",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 22437344,
+"raw": 12672480,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_helmet_types",
+"kind": "code",
+"size": 704,
+"align": 16,
+"va": 22439392,
+"raw": 12674528,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_super_bowl_patch",
+"kind": "code",
+"size": 768,
+"align": 16,
+"va": 22440096,
+"raw": 12675232,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_play_calling",
+"kind": "code",
+"size": 4096,
+"align": 4096,
+"va": 22331392,
+"raw": 12566528,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_play_calling_state",
+"kind": "data",
+"size": 256,
+"align": 16,
+"va": 22014704,
+"raw": 12249840,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coach_pick",
+"kind": "code",
+"size": 4224,
+"align": 16,
+"va": 22440864,
+"raw": 12676000,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coach_pick_state",
+"kind": "data",
+"size": 128,
+"align": 16,
+"va": 22014960,
+"raw": 12250096,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_super_bowl_sites",
+"kind": "code",
+"size": 1824,
+"align": 16,
+"va": 22445088,
+"raw": 12680224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_rain_snow",
+"kind": "code",
+"size": 3392,
+"align": 16,
+"va": 22446912,
+"raw": 12682048,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_rain_snow_tables",
+"kind": "code",
+"size": 1792,
+"align": 16,
+"va": 22450304,
+"raw": 12685440,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_rain_snow_state",
+"kind": "data",
+"size": 352,
+"align": 16,
+"va": 22015088,
+"raw": 12250224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_snow_ground",
+"kind": "code",
+"size": 2048,
+"align": 16,
+"va": 22452096,
+"raw": 12687232,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_majestic13_rig",
+"kind": "code",
+"size": 1120,
+"align": 16,
+"va": 22454144,
+"raw": 12689280,
+"owner_offset": 0
+},
+{
+"owner": "playcall_look",
+"kind": "code",
+"size": 24576,
+"align": 16,
+"va": 22455264,
+"raw": 12690400,
+"owner_offset": 0
+},
+{
+"owner": "playcall_look",
+"kind": "data",
+"size": 96,
+"align": 16,
+"va": 22015440,
+"raw": 12250576,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_last_play_look",
+"kind": "code",
+"size": 4096,
+"align": 16,
+"va": 22479840,
+"raw": 12714976,
+"owner_offset": 0
+},
+{
+"owner": "pause_look",
+"kind": "code",
+"size": 12288,
+"align": 16,
+"va": 22483936,
+"raw": 12719072,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_field_route_look",
+"kind": "code",
+"size": 14420,
+"align": 16,
+"va": 22496224,
+"raw": 12731360,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_field_route_look",
+"kind": "data",
+"size": 2048,
+"align": 4,
+"va": 22015536,
+"raw": 12250672,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_menu_look",
+"kind": "code",
+"size": 131072,
+"align": 16,
+"va": 22510656,
+"raw": 12745792,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_menu_look",
+"kind": "data",
+"size": 12288,
+"align": 16,
+"va": 22017584,
+"raw": 12252720,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_gamecast_live",
+"kind": "code",
+"size": 40960,
+"align": 16,
+"va": 22641728,
+"raw": 12876864,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_gamecast_live",
+"kind": "data",
+"size": 8192,
+"align": 16,
+"va": 22029872,
+"raw": 12265008,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_roster_table",
+"kind": "code",
+"size": 81920,
+"align": 16,
+"va": 22682688,
+"raw": 12917824,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_roster_table",
+"kind": "data",
+"size": 2048,
+"align": 16,
+"va": 22038064,
+"raw": 12273200,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_mynfl_pages",
+"kind": "code",
+"size": 163840,
+"align": 16,
+"va": 22764608,
+"raw": 12999744,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_mynfl_pages",
+"kind": "data",
+"size": 4304,
+"align": 16,
+"va": 22929408,
+"raw": 13164544,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_create_pages",
+"kind": "code",
+"size": 40960,
+"align": 16,
+"va": 22937600,
+"raw": 13172736,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_create_pages",
+"kind": "data",
+"size": 512,
+"align": 16,
+"va": 22978560,
+"raw": 13213696,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_player_card",
+"kind": "code",
+"size": 49152,
+"align": 16,
+"va": 22982656,
+"raw": 13217792,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_player_card",
+"kind": "data",
+"size": 3584,
+"align": 16,
+"va": 23031808,
+"raw": 13266944,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moments_look",
+"kind": "code",
+"size": 24576,
+"align": 16,
+"va": 23035904,
+"raw": 13271040,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moments_look_state",
+"kind": "data",
+"size": 256,
+"align": 16,
+"va": 22040112,
+"raw": 12275248,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_game_ticker",
+"kind": "code",
+"size": 18432,
+"align": 16,
+"va": 23060480,
+"raw": 13295616,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_game_ticker",
+"kind": "data",
+"size": 608,
+"align": 16,
+"va": 23080960,
+"raw": 13316096,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_loading_show",
+"kind": "code",
+"size": 20480,
+"align": 16,
+"va": 23085056,
+"raw": 13320192,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_loading_show",
+"kind": "data",
+"size": 512,
+"align": 16,
+"va": 23105536,
+"raw": 13340672,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_rest_pages",
+"kind": "code",
+"size": 147456,
+"align": 16,
+"va": 23109632,
+"raw": 13344768,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_rest_pages",
+"kind": "data",
+"size": 1024,
+"align": 16,
+"va": 23257088,
+"raw": 13492224,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_profile_pages",
+"kind": "code",
+"size": 86016,
+"align": 16,
+"va": 23261184,
+"raw": 13496320,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_profile_pages",
+"kind": "data",
+"size": 1024,
+"align": 16,
+"va": 23347200,
+"raw": 13582336,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_controller_assign",
+"kind": "code",
+"size": 24576,
+"align": 16,
+"va": 23351296,
+"raw": 13586432,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_controller_assign",
+"kind": "data",
+"size": 512,
+"align": 16,
+"va": 23375872,
+"raw": 13611008,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_fantasy_leaders",
+"kind": "code",
+"size": 36864,
+"align": 16,
+"va": 23379968,
+"raw": 13615104,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_fantasy_leaders",
+"kind": "data",
+"size": 4096,
+"align": 16,
+"va": 23416832,
+"raw": 13651968,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_fantasy_leaders",
+"kind": "read_only",
+"size": 70656,
+"align": 16,
+"va": 23420928,
+"raw": 13656064,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_team_select",
+"kind": "code",
+"size": 32768,
+"align": 16,
+"va": 23491584,
+"raw": 13726720,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_team_select",
+"kind": "data",
+"size": 512,
+"align": 16,
+"va": 23527424,
+"raw": 13762560,
+"owner_offset": 0
+},
+{
+"owner": "audible_look",
+"kind": "code",
+"size": 20480,
+"align": 16,
+"va": 23531520,
+"raw": 13766656,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_new_league",
+"kind": "code",
+"size": 3328,
+"align": 16,
+"va": 23552000,
+"raw": 13787136,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_new_league_state",
+"kind": "data",
+"size": 32,
+"align": 16,
+"va": 22040368,
+"raw": 12275504,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_open_catch",
+"kind": "code",
+"size": 352,
+"align": 16,
+"va": 23555328,
+"raw": 13790464,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_break",
+"kind": "code",
+"size": 224,
+"align": 16,
+"va": 23555680,
+"raw": 13790816,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_qb_break",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 22040400,
+"raw": 12275536,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moment_venues",
+"kind": "code",
+"size": 544,
+"align": 16,
+"va": 21736928,
+"raw": 12025312,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moment_venues",
+"kind": "code",
+"size": 1760,
+"align": 16,
+"va": 21861840,
+"raw": 12096976,
+"owner_offset": 544
+},
+{
+"owner": "nfl2k5_my_career_m3",
+"kind": "data",
+"size": 4096,
+"align": 16,
+"va": 22040576,
+"raw": 12275712,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_period_goalposts",
+"kind": "code",
+"size": 176,
+"align": 16,
+"va": 21864272,
+"raw": 12099408,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_honors",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 21741552,
+"raw": 12029936,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_coach_ai",
+"kind": "data",
+"size": 128,
+"align": 16,
+"va": 21741424,
+"raw": 12029808,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moment_coaches",
+"kind": "data",
+"size": 512,
+"align": 16,
+"va": 21740912,
+"raw": 12029296,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_moment_context",
+"kind": "data",
+"size": 16,
+"align": 16,
+"va": 21740896,
+"raw": 12029280,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_xbe_space_directory",
+"kind": "read_only",
+"size": 1104,
+"align": 4096,
+"va": 22044672,
+"raw": 12279808
+},
+{
+"owner": "nfl2k5_team_ratings_spill",
+"kind": "read_only",
+"size": 464,
+"align": 16,
+"va": 22045776,
+"raw": 12280912,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_team_ratings_spill",
+"kind": "code",
+"size": 448,
+"align": 16,
+"va": 22046240,
+"raw": 12281376,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_hback_spill",
+"kind": "code",
+"size": 1024,
+"align": 16,
+"va": 22046688,
+"raw": 12281824,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_draft_picks_spill",
+"kind": "code",
+"size": 544,
+"align": 16,
+"va": 22047712,
+"raw": 12282848,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_human_tap_burst_spill",
+"kind": "code",
+"size": 512,
+"align": 16,
+"va": 22048256,
+"raw": 12283392,
+"owner_offset": 0
+},
+{
+"owner": "nfl2k5_xbe_space_directory",
+"kind": "read_only",
+"size": 4096,
+"align": 4096,
+"va": 22065152,
+"raw": 12300288,
+"owner_offset": 4096
+},
+{
+"owner": "nfl2k5_my_career_home",
+"kind": "code",
+"va": 21741568,
+"raw": 12029952,
+"size": 53248,
+"align": 4096
+}
+]

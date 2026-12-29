@@ -1,0 +1,5537 @@
+[
+ {
+  "start": "0x000110F0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011101",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011102",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011103",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011104",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011105",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011110",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011637",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0001163A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0001163D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00011A7F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0001228E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000125E8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0001261C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00012E77",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00020E59",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00020E5B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00021036",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00021B6B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002372D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00024C20",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00024C98",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00024CB0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002608E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002675C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002786C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00029E8D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002A068",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002A400",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002B1DA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002BE6E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002C35E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002C91F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002C9E9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002D570",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002D6EC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002EE00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002EE40",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002EEF0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002F58C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002F5A1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002F5B6",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002FF5F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000302BF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030355",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030356",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030357",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030358",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030359",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003035A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003035B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003035D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003035E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003035F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030403",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030405",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003040C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030A09",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00030B4C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00032A1D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00034AE8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00036529",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00038C69",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00039E8F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A01E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A01F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A769",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A836",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A83A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A849",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A84B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A84C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A8BC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A8E4",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A939",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003B09C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003C659",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003C95D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003EC80",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003F184",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003F18E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003F3FA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003F7E9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003FECA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003FFAA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003FFE8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003FFE9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000402D3",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000402D7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000402DB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00040403",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00040406",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00040407",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004040A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00040505",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00040506",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000405B7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004062C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000413DC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00041808",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00041810",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00041FE9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00041FF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00042000",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000437C5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000437CF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00044BB0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00044DF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00045086",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00045100",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00045600",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00045920",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000459D0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00045A20",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00045D10",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00046000",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000461A0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000462A0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00049407",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A41F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A480",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0004A4D0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A531",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A53A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A5B0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A790",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0004A829",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004AA18",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004AC30",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004AC37",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004B36D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004B457",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004B45E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004C60E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004CF30",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004CFE0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D210",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D2E0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D350",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D3C0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D430",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D480",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D4C0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D630",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D720",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004D810",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0005030C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005030D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00051424",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00052407",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00052408",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00052409",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005240F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00052410",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00054146",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000582C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00058320",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0005A48C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005A7D5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005A834",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005A855",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B05C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B0D0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0005B800",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B807",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B87D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B900",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005BA50",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005DBDC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000603BD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000604F9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006090C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006094D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A50",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A51",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A53",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A54",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A55",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A56",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A58",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A73",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A74",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A75",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A77",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A78",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060A90",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060B79",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060B7B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060B7C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060E0D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060E16",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060F0A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00061790",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00062069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000621C9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000621DC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000621EF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006274D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000627E9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00063948",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00063958",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00063978",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000650A0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000663E9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00067150",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00068481",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00068487",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006850C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006870C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00068A03",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00068A0E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006961E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006D910",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006DC10",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00070034",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00070037",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007003B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007012D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007012E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007094F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007096B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007096D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007096F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00070A09",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00070C13",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000716D9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00074060",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007588E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007898F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00078A39",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00078A86",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00078C29",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00079444",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007F549",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00080077",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00080078",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00080079",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008007A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008007B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008007D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008007F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00080274",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00080278",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008027C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008065E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00081D8C",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00084D59",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00084D5A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00087673",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00087BC8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00088100",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008848B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008958D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00089D40",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0009002A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00098A05",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00098D17",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0009A82E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0009EB00",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x000A018D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A0314",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A0592",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A0658",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A065C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A065D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A065F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A066F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A0907",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A090A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A0A0B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A1694",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A3F28",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A6F85",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000AEBE4",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000AED90",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000AEED0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000AF0B0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x000AFEE9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000AFF6A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000AFF88",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0014",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0015",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0016",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0017",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0018",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0019",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B001A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B001B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B001C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B001D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B001E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B001F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0028",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0029",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B002A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B002B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B002C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B002D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B002E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B002F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B02F5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B04FF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B050C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0B1C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0CC6",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0CCB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0D1E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B5B5C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B8802",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BC448",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BE610",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BE680",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BE870",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BFAF7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C0008",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C000A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C000B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C000C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C0466",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C0467",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C0468",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C0469",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C046B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C046C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C046E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C1020",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C102C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C1E9C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C1E9D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C72D0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C7525",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C761D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000CA4B8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000CB473",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000CB54D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D022D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D03CA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D03D7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D03EF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D048B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D0A19",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000D0A3C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000DC610",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E065D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E0CB7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E0D84",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E11CB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E131A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E148C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E148E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E1630",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E17B1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E1BF3",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E1FF9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E238D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E23EB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E257B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E2788",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E27C9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E296D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E4600",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E601D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E8682",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBD48",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBD7B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBD8D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBD9F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBDB5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBDCB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBDE1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBDF7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBE0D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBE23",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBE39",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EF383",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F10DA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F22B0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F25DA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F263E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F26ED",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F280F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F3066",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F44B0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F8100",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000F8AA0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FC729",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FFB78",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FFFF9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FFFFC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FFFFD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010001E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100045",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100046",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100047",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100048",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100049",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010004A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010004B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010004C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010004D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010004E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010004F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100084",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000AF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100104",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100105",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100118",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010013C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001001BF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001001C7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001002BC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001002DD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010035A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010035B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010035D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010035E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001004AB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001006DF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100F7D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100FBE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010124D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101266",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101289",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001014F0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010155E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001015E0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010160D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101680",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010175C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010176B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010184C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010190F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001019DC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101A0E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101A5E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101AB8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101D3F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00101E80",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00101F90",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010200D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001028AF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00102CAB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00102EFE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00108240",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001083B0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00109380",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010BA50",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010C273",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010C2FF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010E9C6",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010EBB8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010F0D1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001117AC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00111C20",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001123AF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00113ACF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00115FB0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00116530",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x00117C10",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00117C30",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00118203",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001197EC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0011D759",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0012003A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00120285",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00120313",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00120348",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00120498",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001207B1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00122830",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00123B20",
+  "observed": true,
+  "note": "function pointer (imm, after padding)"
+ },
+ {
+  "start": "0x00126069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00128F9E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0013000E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0013004F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00130FD8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00131316",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00131C00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00131D16",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00132178",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0013BA50",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0013CA40",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0013ED70",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x00140038",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0014003C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0014003D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00140056",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00140155",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00146C70",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0014D410",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0014D780",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0014E069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0014EC69",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0014F5CF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0014FF6D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00150645",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00151470",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0015186B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00151B69",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00151BB9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00151E6A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00151E6B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00152B80",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00152EB8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00153720",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00159880",
+  "observed": true,
+  "note": "function pointer (imm, after padding)"
+ },
+ {
+  "start": "0x0015BF85",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0015D930",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0015E02B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0015E070",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0015EDD0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0015EDF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0015F100",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0015F120",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0016035C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0016070F",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00161980",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00163BA0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00164013",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00167A30",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00168C70",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00168C8E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0016A780",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0016F8A0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00170076",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00170078",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00170470",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001704C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0017073A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017099B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00173350",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001734D0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00173660",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00173790",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00173830",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00174CE0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00177942",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00178802",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017FF2D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017FFD9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017FFDA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0018011D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001805C7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00181005",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00183CD0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0018C66A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0018EFC0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0019000C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0019000F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0019050D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00190BEB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00195C6A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001963A8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0019686B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00196FB9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001972BA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0019746A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001976B9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00198330",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001A027E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001A036E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001A0F1B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001A4DA0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001A4DD0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001A5790",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001A76A0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001A8B88",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001ABF30",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001AC010",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001AC040",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001AC080",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001B0E0D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B167D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B1C29",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B600E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B602F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B6069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B878A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001BCE40",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001BFDAD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001BFF0D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001BFF4F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001C182D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001C1C89",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001C1E06",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001C1FA0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x001C888D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001CD6BB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D1137",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D6669",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D6CB8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D7BCF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D826B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D83AA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001DFFFC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001DFFFE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001E138C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001E14AE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001E1EA7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001E2152",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001E2338",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EB710",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC841",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC84B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC855",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC85F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC869",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC873",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC87D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC887",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC891",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC89B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC8A5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC8AF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC8FB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC8FF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC903",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC907",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC90B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC90F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC913",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC917",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC91B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC91F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC923",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC927",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC971",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC97B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC985",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC98F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC999",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9A3",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9AD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9B7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9C1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9CB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9D5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EC9DF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EFFFC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EFFFD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EFFFE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001EFFFF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F00FF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F0356",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F073A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F0790",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F200E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F201D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F2CB7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F8A06",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020161B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00201F50",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202000",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202020",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202110",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020291B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202978",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202A40",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202A48",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00202E00",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x00202F40",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00203A78",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002040C7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00204800",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020C250",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0020C2C0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020C5C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0020CE00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020CE39",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020CE59",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020D8D0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020F77E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020F800",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020FFEA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020FFEC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0020FFEE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00210000",
+  "observed": true,
+  "note": "function pointer (data/imm)"
+ },
+ {
+  "start": "0x00210017",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00210018",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021001C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021001E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021001F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00210C70",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00212920",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00213660",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00213FB5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021800E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00218600",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00218700",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00218CC0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00218CD0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00218CE0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00218CF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00218D00",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00218D10",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00218D20",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002190A0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00219A00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00219B40",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0021A9E0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021AAD0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021AE5E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021B08A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021B49C",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0021B900",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021C090",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0021C741",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021CB00",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0021D400",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021D874",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021D900",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021D952",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021DA00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021DC60",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0021E81E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021E860",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021F5F0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0021FF9A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00220017",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00220019",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022006D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022006E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002207E8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00220AE0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022220E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022222B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022224E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022230B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00222400",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00222407",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00222506",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022271E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00223200",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00223500",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00223600",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002244D0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00228AE0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00228C00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022B000",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022C400",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022FBD8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0023001D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0023001E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00230044",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00231900",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00234E00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002381C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0023CE70",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002402FD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002405B6",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00242320",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00242444",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002444C7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00245CD9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024C25E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024FFDE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024FFE7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024FFEE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024FFF7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024FFF8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0024FFFD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002501CD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00250287",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0025029E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00252D8A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00254E00",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0025576A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00255770",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0025A0A0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0025A0C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0025A0D0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0025A0DA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0025DECF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0025E660",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002601FA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0026F654",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0026F66B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0026F682",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0026F696",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0026F6AD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00270025",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00270026",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00270027",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0027002D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0027002F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002702A9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0027036B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00270B1F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00273EE8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0027FF02",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002806EA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002809FB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00280A3B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00280ACC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002817BF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00282209",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00282428",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00282444",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0028294B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00282A0A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00282B00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00284C10",
+  "observed": true,
+  "note": "function pointer (data/imm)"
+ },
+ {
+  "start": "0x00284C50",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284C60",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284CA0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284CB0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284CC0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284CD0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284CE0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284CF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D00",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D10",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D20",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D30",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D40",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D50",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D60",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00284D70",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002899DE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0028FB0E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0028FFFA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0028FFFC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029001B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029001C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029001F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029006B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029006C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029006E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002900F7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290169",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290200",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029029F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002902A5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002902AD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002902B6",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290300",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290F01",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290F04",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290F07",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00291930",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029656C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029706F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029CC69",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029FFBD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029FFFA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029FFFC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029FFFE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0029FFFF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A0038",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A005A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A00BA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A012D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A046E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A07B0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A130E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A1335",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002A5E73",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002B18E7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002B1FDC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002B5F60",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002BDB00",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002BDCF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002BF5F0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002BFF38",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002BFFBC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002BFFEA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C0067",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C0068",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C0069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C006B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C006C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C006D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C006E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C006F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C00ED",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002C34E0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002C8100",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x002CA02F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002CA052",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002CA3C0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002CE7C7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002CEA80",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002CFDE8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D01CC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D02CE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D02D7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D0336",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D033A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D033C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D8069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002DC0B0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002DD869",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E006B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E006C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E006D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E006E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E006F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E034B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E04F3",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E0909",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E0DA5",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E0EC9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E0FCE",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E18CD",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E556B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E656C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002E7930",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002EB5C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002EC069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002ED020",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002EDFB0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002EE000",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002EE040",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002EFDB0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002F2C9C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002F2F3A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002F2F79",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002F4013",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002F4069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002F5690",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002FD930",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x002FE130",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00302125",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0030391C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0030524F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00305845",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00305DC0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00307405",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0030E985",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0030F98F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00310664",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0031066A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00310690",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00310720",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00312E39",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00314640",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003147A0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00314E4F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003150F6",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0031524F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0031E430",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00320025",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320027",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320028",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032002A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032002B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032002D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032002E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032002F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320030",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320034",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320035",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320036",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320037",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320038",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032003A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032003C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320044",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320045",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032004B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032004C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032004D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032005D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032005F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320067",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320068",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320069",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032006D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032006F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320077",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320079",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320210",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320A60",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032239D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032252D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00322F1A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00323720",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00323CCF",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00324C90",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00325A30",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x003287C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00328B00",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x00328C00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00329DC8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032B190",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032C680",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0032FFD8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003303F8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0033304D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0033304E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0033330E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0033FA00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0034052E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00341CC0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00342400",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003425A0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00342D05",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00342DF9",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00347B00",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00353A80",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003563E0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00366E20",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0036F1C0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x003701C8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003701CA",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00388818",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0038FF00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003CAB30",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003CC280",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x003D001E",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003D0020",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003D0050",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0040FEF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x00413970",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0042A260",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0042ADE0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0042B220",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00444C4C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0044E0D0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004945A3",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004B0678",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004B3071",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004B4C7E",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004C0B74",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004C6DA5",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004D5C00",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004D6F20",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004D7C20",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004D9F50",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004DA7D0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x004DA7E0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004DB047",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004DB8B7",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004DF096",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004DF0E8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004DF4DC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004DFAFB",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x004E095D",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x014BC240",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014BEBC7",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014BEF90",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014BFBFA",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014C17D4",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x014DEEB0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x014E884F",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x014E9F6A",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x014E9F7E",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x014EA0B7",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x014EB598",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014EB692",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014EB6D9",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x014EB6E0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x0150CD1A",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01512C2B",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x01514E70",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01514E8D",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0151601F",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01516027",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01516044",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01516AC8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01516BC1",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01516F9B",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01523080",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01528843",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015428CD",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015434D9",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01543EB0",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0154E3C3",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0154E3D3",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0156AE10",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x01579BF0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x015845AC",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01590FD8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x015A6BE8",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015CE048",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x015CFE44",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015E52C8",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x015E6BE0",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x015E8890",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x015E88D8",
+  "observed": true,
+  "note": "function pointer (imm)"
+ },
+ {
+  "start": "0x015F5660",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015F56D0",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015F5710",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x015FBB1C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01604280",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01610E9C",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x016119F0",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01611C50",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0161513C",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01615147",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01615E14",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01619AC4",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01620260",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01620A53",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x01620F10",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01620F1C",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0162194C",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01624A04",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01624E44",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0162517C",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01631B4C",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01648510",
+  "observed": true,
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x016766EA",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x01676713",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0167685F",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0167686D",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ },
+ {
+  "start": "0x0167687C",
+  "observed": true,
+  "note": "function pointer (mod data)"
+ }
+]

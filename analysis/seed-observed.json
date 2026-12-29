@@ -1,0 +1,22 @@
+[
+ {
+  "start": "0x014DF2B3",
+  "note": "franchise autosave hook, called through a pointer after the MyCareer draft (Ubuntu copy, 2026-12-29)"
+ },
+ {
+  "start": "0x01620A25",
+  "note": "entry of a table of jumps the mod's pages go through, five bytes apart (Ubuntu copy, 2026-12-29)"
+ },
+ {
+  "start": "0x01620A2A",
+  "note": "the same table"
+ },
+ {
+  "start": "0x01620A2F",
+  "note": "the same table"
+ },
+ {
+  "start": "0x01620A34",
+  "note": "the same table"
+ }
+]

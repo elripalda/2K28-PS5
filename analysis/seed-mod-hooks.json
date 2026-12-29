@@ -1,0 +1,237 @@
+[
+ {
+  "start": "0x014BADE0",
+  "observed": true,
+  "note": "direct branch from retail .text 002C5A76 into nfl2k5_moment_venues"
+ },
+ {
+  "start": "0x014BC295",
+  "observed": true,
+  "note": "direct branch from retail .text 0007D9CB into nfl2k5_my_career_home"
+ },
+ {
+  "start": "0x014D9C10",
+  "observed": true,
+  "note": "direct branch from retail .text 00062C96 into nfl2k5_moment_venues"
+ },
+ {
+  "start": "0x014DBBB0",
+  "observed": true,
+  "note": "direct branch from retail .text 002C6B40 into nfl2k5_camera"
+ },
+ {
+  "start": "0x014DD764",
+  "observed": true,
+  "note": "direct branch from retail .text 00320B90 into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DD7F5",
+  "observed": true,
+  "note": "direct branch from retail .text 00363690 into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DD7FB",
+  "observed": true,
+  "note": "direct branch from retail .text 003636A3 into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DD807",
+  "observed": true,
+  "note": "direct branch from retail .text 003636BA into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DD812",
+  "observed": true,
+  "note": "direct branch from retail .text 003636CB into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DD846",
+  "observed": true,
+  "note": "direct branch from retail .text 0024FFCB into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DD8ED",
+  "observed": true,
+  "note": "direct branch from retail .text 000EBD35 into nfl2k5_defensive_try_stats"
+ },
+ {
+  "start": "0x014DEFA4",
+  "observed": true,
+  "note": "direct branch from retail .text 0016E540 into nfl2k5_franchise_autosave"
+ },
+ {
+  "start": "0x014E0F76",
+  "observed": true,
+  "note": "direct branch from retail .text 00367BD0 into nfl2k5_coach_ai"
+ },
+ {
+  "start": "0x014E0FBF",
+  "observed": true,
+  "note": "direct branch from retail .text 00350890 into nfl2k5_coach_ai"
+ },
+ {
+  "start": "0x014E1004",
+  "observed": true,
+  "note": "direct branch from retail .text 000F6FEC into nfl2k5_coach_ai"
+ },
+ {
+  "start": "0x014E17B0",
+  "observed": true,
+  "note": "direct branch from retail .text 0020CBE7 into nfl2k5_moment_coaches"
+ },
+ {
+  "start": "0x014E6780",
+  "observed": true,
+  "note": "direct branch from retail .text 001A85E0 into nfl2k5_my_career"
+ },
+ {
+  "start": "0x014EA19F",
+  "observed": true,
+  "note": "direct branch from retail .text 0016DDE0 into nfl2k5_my_career"
+ },
+ {
+  "start": "0x014EF5E0",
+  "observed": true,
+  "note": "direct branch from retail .text 0024CEC4 into nfl2k5_front_office_delegation"
+ },
+ {
+  "start": "0x014EF5FE",
+  "observed": true,
+  "note": "direct branch from retail .text 0024CED6 into nfl2k5_front_office_delegation"
+ },
+ {
+  "start": "0x014EF620",
+  "observed": true,
+  "note": "direct branch from retail .text 0024CF50 into nfl2k5_front_office_delegation"
+ },
+ {
+  "start": "0x014EF63E",
+  "observed": true,
+  "note": "direct branch from retail .text 0024CF62 into nfl2k5_front_office_delegation"
+ },
+ {
+  "start": "0x014EF652",
+  "observed": true,
+  "note": "direct branch from retail .text 0024CF91 into nfl2k5_front_office_delegation"
+ },
+ {
+  "start": "0x014EF8A6",
+  "observed": true,
+  "note": "direct branch from retail .text 000E66F0 into nfl2k5_front_office_delegation"
+ },
+ {
+  "start": "0x014F08B0",
+  "observed": true,
+  "note": "direct branch from retail .text 002C26A0 into nfl2k5_player_progress_screen"
+ },
+ {
+  "start": "0x01506E00",
+  "observed": true,
+  "note": "direct branch from retail .text 0030EF48 into nfl2k5_human_tap_burst_spill"
+ },
+ {
+  "start": "0x0150C11A",
+  "observed": true,
+  "note": "direct branch from retail .text 003216C0 into nfl2k5_pass_rush_stats"
+ },
+ {
+  "start": "0x0152D000",
+  "observed": true,
+  "note": "direct branch from retail .text 00090AB1 into nfl2k5_helmet_side_numbers"
+ },
+ {
+  "start": "0x0153420A",
+  "observed": true,
+  "note": "direct branch from retail .text 00103260 into nfl2k5_sim_outcomes"
+ },
+ {
+  "start": "0x01534584",
+  "observed": true,
+  "note": "direct branch from retail .text 001047E0 into nfl2k5_sim_outcomes"
+ },
+ {
+  "start": "0x015345F5",
+  "observed": true,
+  "note": "direct branch from retail .text 001072C0 into nfl2k5_sim_outcomes"
+ },
+ {
+  "start": "0x01534971",
+  "observed": true,
+  "note": "direct branch from retail .text 0010778D into nfl2k5_sim_outcomes"
+ },
+ {
+  "start": "0x01534A71",
+  "observed": true,
+  "note": "direct branch from retail .text 001074E8 into nfl2k5_sim_outcomes"
+ },
+ {
+  "start": "0x01544000",
+  "observed": true,
+  "note": "direct branch from retail .text 0009C6E1 into s47art_alt_field"
+ },
+ {
+  "start": "0x0154F010",
+  "observed": true,
+  "note": "direct branch from retail .text 00094A7A into nfl2k5_stadium_sound"
+ },
+ {
+  "start": "0x0155CF55",
+  "observed": true,
+  "note": "direct branch from retail .text 0018F8C0 into nfl2k5_protection_calls"
+ },
+ {
+  "start": "0x0155EBBD",
+  "observed": true,
+  "note": "direct branch from retail .text 00247070 into nfl2k5_injured_reserve"
+ },
+ {
+  "start": "0x01564200",
+  "observed": true,
+  "note": "direct branch from retail .text 00106B7B into nfl2k5_sim_outcomes_r3"
+ },
+ {
+  "start": "0x01564244",
+  "observed": true,
+  "note": "direct branch from retail .text 00107578 into nfl2k5_sim_outcomes_r3"
+ },
+ {
+  "start": "0x0156427C",
+  "observed": true,
+  "note": "direct branch from retail .text 001072CB into nfl2k5_sim_outcomes_r3"
+ },
+ {
+  "start": "0x015642CE",
+  "observed": true,
+  "note": "direct branch from retail .text 0010A67E into nfl2k5_sim_outcomes_r3"
+ },
+ {
+  "start": "0x0156456A",
+  "observed": true,
+  "note": "direct branch from retail .text 00148860 into nfl2k5_two_minute_drill"
+ },
+ {
+  "start": "0x01564584",
+  "observed": true,
+  "note": "direct branch from retail .text 00148890 into nfl2k5_two_minute_drill"
+ },
+ {
+  "start": "0x015645DA",
+  "observed": true,
+  "note": "direct branch from retail .text 00148A70 into nfl2k5_two_minute_drill"
+ },
+ {
+  "start": "0x0157088B",
+  "observed": true,
+  "note": "direct branch from retail .text 00071FEF into nfl2k5_last_play_look"
+ },
+ {
+  "start": "0x01615E88",
+  "observed": true,
+  "note": "direct branch from retail .text 002C2907 into nfl2k5_rest_pages"
+ },
+ {
+  "start": "0x01676E60",
+  "observed": true,
+  "note": "direct branch from retail .text 001D9EB8 into nfl2k5_qb_break"
+ }
+]

@@ -1,0 +1,1242 @@
+[
+ {
+  "start": "0x000116F0",
+  "observed": true,
+  "note": "direct branch target from 000119B0"
+ },
+ {
+  "start": "0x00011760",
+  "observed": true,
+  "note": "direct branch target from 00011F50"
+ },
+ {
+  "start": "0x00015707",
+  "observed": true,
+  "note": "direct branch target from 000155AF"
+ },
+ {
+  "start": "0x0001585A",
+  "observed": true,
+  "note": "direct branch target from 0001570D"
+ },
+ {
+  "start": "0x00015880",
+  "observed": true,
+  "note": "direct branch target from 0001570D"
+ },
+ {
+  "start": "0x000429C0",
+  "observed": true,
+  "note": "direct branch target from 000429F0"
+ },
+ {
+  "start": "0x00055030",
+  "observed": true,
+  "note": "direct branch target from 000116F0"
+ },
+ {
+  "start": "0x000599F0",
+  "observed": true,
+  "note": "direct branch target from 000A4610"
+ },
+ {
+  "start": "0x00059B30",
+  "observed": true,
+  "note": "direct branch target from 000A4920"
+ },
+ {
+  "start": "0x0005A490",
+  "observed": true,
+  "note": "direct branch target from 000C2760"
+ },
+ {
+  "start": "0x00063C80",
+  "observed": true,
+  "note": "direct branch target from 000F5A40"
+ },
+ {
+  "start": "0x00064B10",
+  "observed": true,
+  "note": "direct branch target from 0006EBE0"
+ },
+ {
+  "start": "0x00072C00",
+  "observed": true,
+  "note": "direct branch target from 000F50A0"
+ },
+ {
+  "start": "0x00073C80",
+  "observed": true,
+  "note": "direct branch target from 00073D80"
+ },
+ {
+  "start": "0x00077540",
+  "observed": true,
+  "note": "direct branch target from 002C1640"
+ },
+ {
+  "start": "0x00083B60",
+  "observed": true,
+  "note": "direct branch target from 000A2590"
+ },
+ {
+  "start": "0x000886F0",
+  "observed": true,
+  "note": "direct branch target from 00089A90"
+ },
+ {
+  "start": "0x0008A300",
+  "observed": true,
+  "note": "direct branch target from 000DCFB0"
+ },
+ {
+  "start": "0x0008A320",
+  "observed": true,
+  "note": "direct branch target from 000DCFB0"
+ },
+ {
+  "start": "0x0008BE90",
+  "observed": true,
+  "note": "direct branch target from 0006EBE0"
+ },
+ {
+  "start": "0x0009CFC0",
+  "observed": true,
+  "note": "direct branch target from 0156B3CD"
+ },
+ {
+  "start": "0x000A1660",
+  "observed": true,
+  "note": "direct branch target from 00222A00"
+ },
+ {
+  "start": "0x000A2580",
+  "observed": true,
+  "note": "direct branch target from 0025E830"
+ },
+ {
+  "start": "0x000A2590",
+  "observed": true,
+  "note": "direct branch target from 0025E8F0"
+ },
+ {
+  "start": "0x000A27D0",
+  "observed": true,
+  "note": "direct branch target from 00055030"
+ },
+ {
+  "start": "0x000BD7E0",
+  "observed": true,
+  "note": "direct branch target from 001393B0"
+ },
+ {
+  "start": "0x000CD720",
+  "observed": true,
+  "note": "direct branch target from 000D72E0"
+ },
+ {
+  "start": "0x000DE630",
+  "observed": true,
+  "note": "direct branch target from 002B3500"
+ },
+ {
+  "start": "0x000E68D8",
+  "observed": true,
+  "note": "direct branch target from 000E6780"
+ },
+ {
+  "start": "0x000E6923",
+  "observed": true,
+  "note": "direct branch target from 000E68D8"
+ },
+ {
+  "start": "0x000E6D15",
+  "observed": true,
+  "note": "direct branch target from 000E6923"
+ },
+ {
+  "start": "0x000E6EAD",
+  "observed": true,
+  "note": "direct branch target from 002BD266"
+ },
+ {
+  "start": "0x000EB0F1",
+  "observed": true,
+  "note": "direct branch target from 000EBEA0"
+ },
+ {
+  "start": "0x000EB1E1",
+  "observed": true,
+  "note": "direct branch target from 000EB0F1"
+ },
+ {
+  "start": "0x001089CF",
+  "observed": true,
+  "note": "direct branch target from 00108A07"
+ },
+ {
+  "start": "0x0010D0B0",
+  "observed": true,
+  "note": "direct branch target from 0010D140"
+ },
+ {
+  "start": "0x00116380",
+  "observed": true,
+  "note": "direct branch target from 000A2964"
+ },
+ {
+  "start": "0x00117310",
+  "observed": true,
+  "note": "direct branch target from 00117590"
+ },
+ {
+  "start": "0x00117430",
+  "observed": true,
+  "note": "direct branch target from 00117590"
+ },
+ {
+  "start": "0x0011BEB0",
+  "observed": true,
+  "note": "direct branch target from 000DA3C0"
+ },
+ {
+  "start": "0x0011C0E0",
+  "observed": true,
+  "note": "direct branch target from 000DB0C0"
+ },
+ {
+  "start": "0x0011C0F0",
+  "observed": true,
+  "note": "direct branch target from 000DB0C0"
+ },
+ {
+  "start": "0x0011D580",
+  "observed": true,
+  "note": "direct branch target from 0011D5B0"
+ },
+ {
+  "start": "0x001207B0",
+  "observed": true,
+  "note": "direct branch target from 00123180"
+ },
+ {
+  "start": "0x00125700",
+  "observed": true,
+  "note": "direct branch target from 00064C70"
+ },
+ {
+  "start": "0x001286E0",
+  "observed": true,
+  "note": "direct branch target from 00357210"
+ },
+ {
+  "start": "0x00128BD0",
+  "observed": true,
+  "note": "direct branch target from 0036E0E0"
+ },
+ {
+  "start": "0x0012B7D0",
+  "observed": true,
+  "note": "direct branch target from 00146610"
+ },
+ {
+  "start": "0x00130010",
+  "observed": true,
+  "note": "direct branch target from 00083B70"
+ },
+ {
+  "start": "0x00137C90",
+  "observed": true,
+  "note": "direct branch target from 001388D0"
+ },
+ {
+  "start": "0x00137CF0",
+  "observed": true,
+  "note": "direct branch target from 001388D0"
+ },
+ {
+  "start": "0x0013D410",
+  "observed": true,
+  "note": "direct branch target from 000EA740"
+ },
+ {
+  "start": "0x0013DB50",
+  "observed": true,
+  "note": "direct branch target from 0013DC80"
+ },
+ {
+  "start": "0x001425C0",
+  "observed": true,
+  "note": "direct branch target from 002C25C0"
+ },
+ {
+  "start": "0x0014F4F0",
+  "observed": true,
+  "note": "direct branch target from 0006EEA0"
+ },
+ {
+  "start": "0x0014FA90",
+  "observed": true,
+  "note": "direct branch target from 000A0190"
+ },
+ {
+  "start": "0x0015F790",
+  "observed": true,
+  "note": "direct branch target from 0021C640"
+ },
+ {
+  "start": "0x0015FB20",
+  "observed": true,
+  "note": "direct branch target from 0021D770"
+ },
+ {
+  "start": "0x0016CAA0",
+  "observed": true,
+  "note": "direct branch target from 0016D6F0"
+ },
+ {
+  "start": "0x00191EB0",
+  "observed": true,
+  "note": "direct branch target from 0034E380"
+ },
+ {
+  "start": "0x001B68F0",
+  "observed": true,
+  "note": "direct branch target from 001B6A80"
+ },
+ {
+  "start": "0x001BA980",
+  "observed": true,
+  "note": "direct branch target from 000A1660"
+ },
+ {
+  "start": "0x001BDB30",
+  "observed": true,
+  "note": "direct branch target from 000DD520"
+ },
+ {
+  "start": "0x001C17E0",
+  "observed": true,
+  "note": "direct branch target from 0025F3C0"
+ },
+ {
+  "start": "0x001C6320",
+  "observed": true,
+  "note": "direct branch target from 00322BB6"
+ },
+ {
+  "start": "0x001FE370",
+  "observed": true,
+  "note": "direct branch target from 002024C0"
+ },
+ {
+  "start": "0x0024C3A0",
+  "observed": true,
+  "note": "direct branch target from 00327A00"
+ },
+ {
+  "start": "0x00251050",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x00251180",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x002511F0",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x00251390",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x002514C0",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x00251710",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x002517B0",
+  "observed": true,
+  "note": "direct branch target from 000CAA90"
+ },
+ {
+  "start": "0x0025E360",
+  "observed": true,
+  "note": "direct branch target from 0025E580"
+ },
+ {
+  "start": "0x0025E780",
+  "observed": true,
+  "note": "direct branch target from 0025E9B0"
+ },
+ {
+  "start": "0x0025E7BC",
+  "observed": true,
+  "note": "direct branch target from 014DE34B"
+ },
+ {
+  "start": "0x0026AE20",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x0026AE40",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x0026AEC0",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x0026AF50",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x0026AF80",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x0026B040",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x0026B0E0",
+  "observed": true,
+  "note": "direct branch target from 0026B330"
+ },
+ {
+  "start": "0x00274480",
+  "observed": true,
+  "note": "direct branch target from 00077470"
+ },
+ {
+  "start": "0x0027B570",
+  "observed": true,
+  "note": "direct branch target from 0027B580"
+ },
+ {
+  "start": "0x0027C8C0",
+  "observed": true,
+  "note": "direct branch target from 00348110"
+ },
+ {
+  "start": "0x0027CA80",
+  "observed": true,
+  "note": "direct branch target from 00348C90"
+ },
+ {
+  "start": "0x0027F3A0",
+  "observed": true,
+  "note": "direct branch target from 0032B0C0"
+ },
+ {
+  "start": "0x00285280",
+  "observed": true,
+  "note": "direct branch target from 0024DC00"
+ },
+ {
+  "start": "0x00285320",
+  "observed": true,
+  "note": "direct branch target from 0024DC00"
+ },
+ {
+  "start": "0x002853C0",
+  "observed": true,
+  "note": "direct branch target from 0024DC00"
+ },
+ {
+  "start": "0x00285BB0",
+  "observed": true,
+  "note": "direct branch target from 0024E3E0"
+ },
+ {
+  "start": "0x00285C30",
+  "observed": true,
+  "note": "direct branch target from 0024E3E0"
+ },
+ {
+  "start": "0x00285CB0",
+  "observed": true,
+  "note": "direct branch target from 0024E3E0"
+ },
+ {
+  "start": "0x00285F50",
+  "observed": true,
+  "note": "direct branch target from 0024E590"
+ },
+ {
+  "start": "0x00285FE0",
+  "observed": true,
+  "note": "direct branch target from 0024E590"
+ },
+ {
+  "start": "0x00286110",
+  "observed": true,
+  "note": "direct branch target from 0024E590"
+ },
+ {
+  "start": "0x00286300",
+  "observed": true,
+  "note": "direct branch target from 0024E700"
+ },
+ {
+  "start": "0x00286510",
+  "observed": true,
+  "note": "direct branch target from 0024E850"
+ },
+ {
+  "start": "0x002865A0",
+  "observed": true,
+  "note": "direct branch target from 0024E850"
+ },
+ {
+  "start": "0x002869F0",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00286A90",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00286C30",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00286CD0",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00286D80",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00286E20",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00286FB0",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00287030",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x002870D0",
+  "observed": true,
+  "note": "direct branch target from 0024EBD0"
+ },
+ {
+  "start": "0x00287140",
+  "observed": true,
+  "note": "direct branch target from 0024EED0"
+ },
+ {
+  "start": "0x002871A0",
+  "observed": true,
+  "note": "direct branch target from 0024EF10"
+ },
+ {
+  "start": "0x00287200",
+  "observed": true,
+  "note": "direct branch target from 0024EF10"
+ },
+ {
+  "start": "0x002872A0",
+  "observed": true,
+  "note": "direct branch target from 0024EF90"
+ },
+ {
+  "start": "0x002874B0",
+  "observed": true,
+  "note": "direct branch target from 0024EFD0"
+ },
+ {
+  "start": "0x00287530",
+  "observed": true,
+  "note": "direct branch target from 0024F060"
+ },
+ {
+  "start": "0x002875B0",
+  "observed": true,
+  "note": "direct branch target from 0024F0A0"
+ },
+ {
+  "start": "0x00287650",
+  "observed": true,
+  "note": "direct branch target from 0024F0A0"
+ },
+ {
+  "start": "0x002877B0",
+  "observed": true,
+  "note": "direct branch target from 0024F180"
+ },
+ {
+  "start": "0x00287830",
+  "observed": true,
+  "note": "direct branch target from 0024F180"
+ },
+ {
+  "start": "0x002878B0",
+  "observed": true,
+  "note": "direct branch target from 0024F180"
+ },
+ {
+  "start": "0x00287A10",
+  "observed": true,
+  "note": "direct branch target from 0024F290"
+ },
+ {
+  "start": "0x00287C20",
+  "observed": true,
+  "note": "direct branch target from 0024F470"
+ },
+ {
+  "start": "0x00287CC0",
+  "observed": true,
+  "note": "direct branch target from 0024F470"
+ },
+ {
+  "start": "0x00287D60",
+  "observed": true,
+  "note": "direct branch target from 0024F470"
+ },
+ {
+  "start": "0x00287E00",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00287F30",
+  "observed": true,
+  "note": "direct branch target from 0024F5D0"
+ },
+ {
+  "start": "0x00288060",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288170",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288270",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288300",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288380",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288420",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x002884C0",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288560",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288600",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288670",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288680",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288710",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x002887B0",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288830",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x002888D0",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x00288950",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x002889F0",
+  "observed": true,
+  "note": "direct branch target from 0024F650"
+ },
+ {
+  "start": "0x0028F2D9",
+  "observed": true,
+  "note": "direct branch target from 0025628D"
+ },
+ {
+  "start": "0x0028FD60",
+  "observed": true,
+  "note": "direct branch target from 0015DB50"
+ },
+ {
+  "start": "0x0029B7A0",
+  "observed": true,
+  "note": "direct branch target from 00357210"
+ },
+ {
+  "start": "0x002A6000",
+  "observed": true,
+  "note": "direct branch target from 00351B90"
+ },
+ {
+  "start": "0x002AA4F0",
+  "observed": true,
+  "note": "direct branch target from 002B1B60"
+ },
+ {
+  "start": "0x002B1340",
+  "observed": true,
+  "note": "direct branch target from 002B1810"
+ },
+ {
+  "start": "0x002B1FC0",
+  "observed": true,
+  "note": "direct branch target from 003420C0"
+ },
+ {
+  "start": "0x002B33E0",
+  "observed": true,
+  "note": "direct branch target from 002B3500"
+ },
+ {
+  "start": "0x002BD266",
+  "observed": true,
+  "note": "direct branch target from 01530002"
+ },
+ {
+  "start": "0x002BD2FD",
+  "observed": true,
+  "note": "direct branch target from 000E6EAD"
+ },
+ {
+  "start": "0x002BD33F",
+  "observed": true,
+  "note": "direct branch target from 01530002"
+ },
+ {
+  "start": "0x002C10F0",
+  "observed": true,
+  "note": "direct branch target from 002C1640"
+ },
+ {
+  "start": "0x002C4460",
+  "observed": true,
+  "note": "direct branch target from 002C4E10"
+ },
+ {
+  "start": "0x002C5340",
+  "observed": true,
+  "note": "direct branch target from 002C5860"
+ },
+ {
+  "start": "0x002C5470",
+  "observed": true,
+  "note": "direct branch target from 002C5860"
+ },
+ {
+  "start": "0x002C55F0",
+  "observed": true,
+  "note": "direct branch target from 002C5860"
+ },
+ {
+  "start": "0x002D13A0",
+  "observed": true,
+  "note": "direct branch target from 002D1530"
+ },
+ {
+  "start": "0x002EFDB5",
+  "observed": true,
+  "note": "direct branch target from 014E3059"
+ },
+ {
+  "start": "0x002FDF30",
+  "observed": true,
+  "note": "direct branch target from 002FE120"
+ },
+ {
+  "start": "0x002FE120",
+  "observed": true,
+  "note": "direct branch target from 002FE136"
+ },
+ {
+  "start": "0x002FE136",
+  "observed": true,
+  "note": "direct branch target from 014E3059"
+ },
+ {
+  "start": "0x0031F9A0",
+  "observed": true,
+  "note": "direct branch target from 0031FB70"
+ },
+ {
+  "start": "0x00322CDF",
+  "observed": true,
+  "note": "direct branch target from 001C6320"
+ },
+ {
+  "start": "0x00325550",
+  "observed": true,
+  "note": "direct branch target from 00325910"
+ },
+ {
+  "start": "0x00332986",
+  "observed": true,
+  "note": "direct branch target from 002B4008"
+ },
+ {
+  "start": "0x00343310",
+  "observed": true,
+  "note": "direct branch target from 00346A80"
+ },
+ {
+  "start": "0x00353860",
+  "observed": true,
+  "note": "direct branch target from 00353C20"
+ },
+ {
+  "start": "0x00355DD0",
+  "observed": true,
+  "note": "direct branch target from 00355DE0"
+ },
+ {
+  "start": "0x00357370",
+  "observed": true,
+  "note": "direct branch target from 003573A0"
+ },
+ {
+  "start": "0x003579A3",
+  "observed": true,
+  "note": "direct branch target from 00329C98"
+ },
+ {
+  "start": "0x0035C670",
+  "observed": true,
+  "note": "direct branch target from 0035F260"
+ },
+ {
+  "start": "0x0035F200",
+  "observed": true,
+  "note": "direct branch target from 00361640"
+ },
+ {
+  "start": "0x00361C70",
+  "observed": true,
+  "note": "direct branch target from 00362030"
+ },
+ {
+  "start": "0x00361D40",
+  "observed": true,
+  "note": "direct branch target from 00362030"
+ },
+ {
+  "start": "0x003636B0",
+  "observed": true,
+  "note": "direct branch target from 003639B0"
+ },
+ {
+  "start": "0x00364B90",
+  "observed": true,
+  "note": "direct branch target from 00364E80"
+ },
+ {
+  "start": "0x00364E80",
+  "observed": true,
+  "note": "direct branch target from 0033FCA0"
+ },
+ {
+  "start": "0x0036A0A0",
+  "observed": true,
+  "note": "direct branch target from 0036A760"
+ },
+ {
+  "start": "0x0036A0C0",
+  "observed": true,
+  "note": "direct branch target from 0036A760"
+ },
+ {
+  "start": "0x0036A6B0",
+  "observed": true,
+  "note": "direct branch target from 0036A760"
+ },
+ {
+  "start": "0x0036D820",
+  "observed": true,
+  "note": "direct branch target from 0036DA30"
+ },
+ {
+  "start": "0x0036D970",
+  "observed": true,
+  "note": "direct branch target from 0036DA30"
+ },
+ {
+  "start": "0x0036E010",
+  "observed": true,
+  "note": "direct branch target from 003538D0"
+ },
+ {
+  "start": "0x0036E0A0",
+  "observed": true,
+  "note": "direct branch target from 00353ED0"
+ },
+ {
+  "start": "0x0036E0E0",
+  "observed": true,
+  "note": "direct branch target from 00353ED0"
+ },
+ {
+  "start": "0x00375F82",
+  "observed": true,
+  "note": "direct branch target from 00375D84"
+ },
+ {
+  "start": "0x00377FFC",
+  "observed": true,
+  "note": "direct branch target from 00377F44"
+ },
+ {
+  "start": "0x003A5F90",
+  "observed": true,
+  "note": "direct branch target from 003A5FC7"
+ },
+ {
+  "start": "0x003D1650",
+  "observed": true,
+  "note": "direct branch target from 00323B30"
+ },
+ {
+  "start": "0x003D2215",
+  "observed": true,
+  "note": "direct branch target from 003D224A"
+ },
+ {
+  "start": "0x003E16C4",
+  "observed": true,
+  "note": "direct branch target from 002BC670"
+ },
+ {
+  "start": "0x0041B390",
+  "observed": true,
+  "note": "direct branch target from 0041B2AB"
+ },
+ {
+  "start": "0x0041B392",
+  "observed": true,
+  "note": "direct branch target from 0041B2AB"
+ },
+ {
+  "start": "0x0041D9E3",
+  "observed": true,
+  "note": "direct branch target from 0041D952"
+ },
+ {
+  "start": "0x0041DAE6",
+  "observed": true,
+  "note": "direct branch target from 0041DA55"
+ },
+ {
+  "start": "0x0041E0E6",
+  "observed": true,
+  "note": "direct branch target from 0041DAEC"
+ },
+ {
+  "start": "0x004457BB",
+  "observed": true,
+  "note": "direct branch target from 00445CFB"
+ },
+ {
+  "start": "0x00449413",
+  "observed": true,
+  "note": "direct branch target from 00443789"
+ },
+ {
+  "start": "0x00484C40",
+  "observed": true,
+  "note": "direct branch target from 00484DEE"
+ },
+ {
+  "start": "0x00484CB2",
+  "observed": true,
+  "note": "direct branch target from 00484E3D"
+ },
+ {
+  "start": "0x00484D9A",
+  "observed": true,
+  "note": "direct branch target from 00484EC1"
+ },
+ {
+  "start": "0x00484DBC",
+  "observed": true,
+  "note": "direct branch target from 00484EC1"
+ },
+ {
+  "start": "0x00485157",
+  "observed": true,
+  "note": "direct branch target from 00485220"
+ },
+ {
+  "start": "0x00485179",
+  "observed": true,
+  "note": "direct branch target from 0048524D"
+ },
+ {
+  "start": "0x0048518A",
+  "observed": true,
+  "note": "direct branch target from 0048524D"
+ },
+ {
+  "start": "0x004861EA",
+  "observed": true,
+  "note": "direct branch target from 00484F43"
+ },
+ {
+  "start": "0x0048637B",
+  "observed": true,
+  "note": "direct branch target from 00484F64"
+ },
+ {
+  "start": "0x004A6ACF",
+  "observed": true,
+  "note": "direct branch target from 00499D66"
+ },
+ {
+  "start": "0x004A6AFA",
+  "observed": true,
+  "note": "direct branch target from 0049A366"
+ },
+ {
+  "start": "0x004A6B1C",
+  "observed": true,
+  "note": "direct branch target from 0049A366"
+ },
+ {
+  "start": "0x004A6B61",
+  "observed": true,
+  "note": "direct branch target from 0049A366"
+ },
+ {
+  "start": "0x004AD0A1",
+  "observed": true,
+  "note": "direct branch target from 00499E43"
+ },
+ {
+  "start": "0x004AF34C",
+  "observed": true,
+  "note": "direct branch target from 0049A24E"
+ },
+ {
+  "start": "0x004AF364",
+  "observed": true,
+  "note": "direct branch target from 0049A24E"
+ },
+ {
+  "start": "0x004B3190",
+  "observed": true,
+  "note": "direct branch target from 0049A024"
+ },
+ {
+  "start": "0x004B34C8",
+  "observed": true,
+  "note": "direct branch target from 0049A147"
+ },
+ {
+  "start": "0x004BA64B",
+  "observed": true,
+  "note": "direct branch target from 0049A418"
+ },
+ {
+  "start": "0x004BAEE7",
+  "observed": true,
+  "note": "direct branch target from 0049A4FC"
+ },
+ {
+  "start": "0x004BB0BD",
+  "observed": true,
+  "note": "direct branch target from 0049A4FC"
+ },
+ {
+  "start": "0x004BB0FD",
+  "observed": true,
+  "note": "direct branch target from 0049A4FC"
+ },
+ {
+  "start": "0x004BB49B",
+  "observed": true,
+  "note": "direct branch target from 0049A584"
+ },
+ {
+  "start": "0x004BB6CA",
+  "observed": true,
+  "note": "direct branch target from 0049A4FC"
+ },
+ {
+  "start": "0x004BC79D",
+  "observed": true,
+  "note": "direct branch target from 0049A366"
+ },
+ {
+  "start": "0x014BADEF",
+  "observed": true,
+  "note": "direct branch target from 00077540"
+ },
+ {
+  "start": "0x014BF101",
+  "observed": true,
+  "note": "direct branch target from 014C191C"
+ },
+ {
+  "start": "0x014BF86D",
+  "observed": true,
+  "note": "direct branch target from 014C191C"
+ },
+ {
+  "start": "0x014C12DE",
+  "observed": true,
+  "note": "direct branch target from 014C191C"
+ },
+ {
+  "start": "0x014DBEA0",
+  "observed": true,
+  "note": "direct branch target from 014DE34B"
+ },
+ {
+  "start": "0x014DE34B",
+  "observed": true,
+  "note": "direct branch target from 0025E780"
+ },
+ {
+  "start": "0x014DFA45",
+  "observed": true,
+  "note": "direct branch target from 0014F168"
+ },
+ {
+  "start": "0x014E3008",
+  "observed": true,
+  "note": "direct branch target from 002FDF30"
+ },
+ {
+  "start": "0x014E9422",
+  "observed": true,
+  "note": "direct branch target from 014E95EC"
+ },
+ {
+  "start": "0x014EB1B0",
+  "observed": true,
+  "note": "direct branch target from 014EC85A"
+ },
+ {
+  "start": "0x014ECA09",
+  "observed": true,
+  "note": "direct branch target from 0006C08A"
+ },
+ {
+  "start": "0x014ED77B",
+  "observed": true,
+  "note": "direct branch target from 014ED070"
+ },
+ {
+  "start": "0x014EDC45",
+  "observed": true,
+  "note": "direct branch target from 014DFBE9"
+ },
+ {
+  "start": "0x014EDE7F",
+  "observed": true,
+  "note": "direct branch target from 014DFBE9"
+ },
+ {
+  "start": "0x014EFA55",
+  "observed": true,
+  "note": "direct branch target from 002BE6F0"
+ },
+ {
+  "start": "0x014F1EF0",
+  "observed": true,
+  "note": "direct branch target from 0006E39A"
+ },
+ {
+  "start": "0x01530000",
+  "observed": true,
+  "note": "direct branch target from 0154D041"
+ },
+ {
+  "start": "0x0154611E",
+  "observed": true,
+  "note": "direct branch target from 00325550"
+ },
+ {
+  "start": "0x0156C2A0",
+  "observed": true,
+  "note": "direct branch target from 0156AB1A"
+ },
+ {
+  "start": "0x015FB634",
+  "observed": true,
+  "note": "direct branch target from 015FC140"
+ },
+ {
+  "start": "0x01667400",
+  "observed": true,
+  "note": "direct branch target from 016681BC"
+ }
+]

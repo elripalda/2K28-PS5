@@ -1,0 +1,65 @@
+NFL 2K28 for PS5, build 0.5
+===========================
+
+The SOFTDRINK 2K28 project (ESPN NFL 2K5 rebuilt for the 2026 season), running natively
+on a jailbroken PS5.
+
+ZERO GAME FILES. This is only a translation layer that runs the SOFTDRINK 2K28 project
+natively on the PS5. You make your own ISO with 2K5 Mod Studio, from your own ESPN NFL
+2K5 disc, and the app installs the game from it.
+
+The easiest way to install and update it is RecompStore, the free homebrew app store
+for jailbroken PS5: recompstore.com
+
+WHAT YOU NEED
+- A jailbroken PS5 that runs homebrew apps from /data/homebrew/
+- Your own SOFTDRINK 2K28 ISO, made with 2K5 Mod Studio from your own ESPN NFL 2K5
+  disc (USA, Xbox). This build plays the Full edition; the hub checks your ISO.
+- A USB drive for the ISO, and about 7 GB free on the console.
+
+INSTALL BY HAND
+1. Copy the PPSA92028 folder to /data/homebrew/ on your PS5.
+2. Put your ISO on a USB drive, at the top or one folder down, and plug it in.
+3. Start NFL 2K28 from your homebrew launcher. The hub opens.
+4. Go to Install (R1), choose your ISO and wait while the files are copied.
+   Then press Options to start the game.
+
+To update: copy the new PPSA92028 folder over the old one. The installed game, your
+saves and your settings stay.
+
+IN THE HUB
+L1 and R1 change page. Settings has the resolution (up to 4K), upscaling (AMD FSR 1),
+sharpness, anti-aliasing, the CRT filter, the button prompts (PlayStation or Xbox) and
+the frame counter. Saves backs up and restores your saves and imports them from an
+Xbox or an emulator. Controls shows which Xbox button each of yours is.
+
+WHERE THINGS ARE
+- Game files:            /data/homebrew/PPSA92028/GameData
+- Saves and settings:    /data/SOFTDRINK2K28
+- Logs:                  /data/homebrew/PPSA92028/logs
+
+GOOD TO KNOW
+- Reported working on a PS5: exhibition games, MyNFL and MyCareer. NFL Moments and
+  practice were tried on a PC test rig only. Situation, 2-Minute Drill, Tournament and
+  whole seasons have not been tried.
+- If a mode sends you back to the menu or the game closes, send the logs folder with
+  what you pressed. The log says what the game asked for and did not find.
+- 2x anti-aliasing is untested. Online play is not there.
+
+CREDITS
+Soft Drink TV: SOFTDRINK 2K28 and 2K5 Mod Studio, the game this plays.
+elripalda: the PS5 port and the hub.
+sp00nz and the xemu project: xboxrecomp. Vlad Yanhursky: DefJamFFNY-recomp.
+mihawk-99, Nazky, BlackBearReloaded, ps5-payload-dev: what makes a Vulkan app run on
+the PS5. AMD: FSR 1. SDL3, Dear ImGui, glslang, stb, zlib, and the Oswald and Inter fonts.
+The hub's button icons: Button Icons and Controls by Zacksly (CC BY 3.0 Licensed |
+zacksly.itch.io), adapted for the hub.
+
+LICENCES
+The port's own code is under the MIT License. The app as a whole is shared under
+GPL-3.0-or-later, because of the start-up code it links; the source is published with
+it. Every licence text is in PPSA92028/licenses, with a list in NOTICE.txt there.
+None of them cover the game or the mod.
+
+An unofficial fan project, not affiliated with or endorsed by 2K, Visual Concepts,
+Sega, ESPN, the NFL, Microsoft or Sony.

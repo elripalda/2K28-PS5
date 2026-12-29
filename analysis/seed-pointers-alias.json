@@ -1,0 +1,1405 @@
+[
+ {
+  "start": "0x000140C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00016856",
+  "note": "a run called it"
+ },
+ {
+  "start": "0x00019003",
+  "note": "imm"
+ },
+ {
+  "start": "0x00021B80",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00021CB0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000229E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00025CE0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000262B0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000270D0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0002D4C0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0002F300",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00032880",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00033480",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00034410",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00035F60",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0003A140",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0003C490",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00041A50",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00048A70",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00048E80",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004A5E0",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004A640",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0004B910",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0004C1B0",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004C220",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004C290",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004C300",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004C360",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004C3C0",
+  "note": "imm"
+ },
+ {
+  "start": "0x0004C420",
+  "note": "imm"
+ },
+ {
+  "start": "0x00052210",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00052440",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00054760",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000547A0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00055760",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00055820",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00057EA0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00058180",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B910",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B930",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005B940",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005BA00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005BB00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0005F0E0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00060C40",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00062050",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00065290",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0006B780",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0006E5D0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00070500",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00075580",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000757D0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007DD80",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0007E850",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00083D60",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00084840",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00087640",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008B800",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008B810",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0008D3C6",
+  "note": "a run called it"
+ },
+ {
+  "start": "0x00093E90",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00097090",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00097690",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0009A760",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0009AE90",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0009E890",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A3C40",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A6850",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000A94B0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000AD1D0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000AFF96",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0034",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0035",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0036",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0037",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0038",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0039",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B003A",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B003B",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B003C",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B003D",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B003E",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B003F",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0327",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B0328",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B4A60",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B5A10",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000B5C80",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BAB1C",
+  "note": "imm"
+ },
+ {
+  "start": "0x000BCC60",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000BF080",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000C07D0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000C1EA0",
+  "note": "imm"
+ },
+ {
+  "start": "0x000C24B0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000C8D00",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000CB120",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000CB31E",
+  "note": "a run called it"
+ },
+ {
+  "start": "0x000D0180",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000D2A70",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000D7460",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000D8570",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000D8950",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000D8B20",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000DD060",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000DD910",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E2280",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E3F20",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000E40C0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000EBCC0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000EC090",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000EF2E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000EF9E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000F4040",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000F4170",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x000F9B7C",
+  "note": "imm"
+ },
+ {
+  "start": "0x000FB900",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FBD00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x000FFFFF",
+  "note": "imm"
+ },
+ {
+  "start": "0x001000C1",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C2",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C3",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C4",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C5",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C6",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C7",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C8",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000C9",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000CA",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000CB",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000CC",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000CD",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000CE",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000CF",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001000F0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00100190",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00100300",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00104AF0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0010A100",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0010B9F0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010BB00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0010DD00",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0010E480",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00118BF0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00120440",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00120DC0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00122880",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00126880",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0012A5C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0012CA90",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0012E4A0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0012E8B0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0012E9C0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001323D0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x001323F0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00132720",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00132810",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001328B0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001332ED",
+  "note": "imm"
+ },
+ {
+  "start": "0x00136510",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0013BA00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0013C660",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00140077",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00140098",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00142780",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00151A00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00155D80",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00159CC0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0015BEC0",
+  "note": "imm"
+ },
+ {
+  "start": "0x0015BEF0",
+  "note": "imm"
+ },
+ {
+  "start": "0x0015BF70",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0015D480",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0015DD30",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00168C90",
+  "note": "imm"
+ },
+ {
+  "start": "0x0016BB00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0016E8A0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0016F180",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0016F1C0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0016F650",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00172A50",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00179780",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017B450",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017B9C0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0017DEE0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0018E140",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x001900EC",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00197CB0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0019EF20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x001ABA84",
+  "note": "imm"
+ },
+ {
+  "start": "0x001AD540",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x001B3CE0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001B40D0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001C1100",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x001C8D40",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D3900",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001D4990",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x001D7B80",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001E8050",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x001F8B70",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00200B80",
+  "note": "imm"
+ },
+ {
+  "start": "0x002029E0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00204DC8",
+  "note": "a run called it"
+ },
+ {
+  "start": "0x00205900",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0020C320",
+  "note": "imm"
+ },
+ {
+  "start": "0x0020C400",
+  "note": "imm"
+ },
+ {
+  "start": "0x0020CB30",
+  "note": "imm"
+ },
+ {
+  "start": "0x00212BC0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00216800",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00218F20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00219620",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00219DF0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0021DE50",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0021E130",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0021FA00",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0021FD70",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00225400",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0022B9C0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0022EC40",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0023005D",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00234781",
+  "note": "imm"
+ },
+ {
+  "start": "0x00234F00",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00243A70",
+  "note": "imm"
+ },
+ {
+  "start": "0x0025000A",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0025000C",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00250030",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002501D0",
+  "note": "imm"
+ },
+ {
+  "start": "0x00250290",
+  "note": "imm"
+ },
+ {
+  "start": "0x002502A0",
+  "note": "imm"
+ },
+ {
+  "start": "0x00253260",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00257A20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00257F60",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00258920",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0025A090",
+  "note": "imm"
+ },
+ {
+  "start": "0x0025B910",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0025ED20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0025EEA0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0026D920",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0026FB00",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0027FF10",
+  "note": "imm"
+ },
+ {
+  "start": "0x0029002E",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00290070",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00298D30",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00298E90",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00298F50",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002A014A",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002AA5E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002AB710",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002AE6C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002AEFB0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002AF0E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B0660",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B1160",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B1DC0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B4230",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B4350",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B4420",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B4C30",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B4DF0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B5120",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B54E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B5660",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B5770",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B58D0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B59F0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B5BA0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B63E0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6530",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6840",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6990",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6A80",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6BD0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6CB0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B6E20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B8700",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002B8810",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002BA750",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002C46C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002CDD39",
+  "note": "imm"
+ },
+ {
+  "start": "0x002CEA00",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x002D02FC",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D20A0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002D4100",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x002EB920",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x0030DF90",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0030ECF0",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00317540",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0031A280",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0031A420",
+  "note": "imm"
+ },
+ {
+  "start": "0x0031E650",
+  "note": "imm"
+ },
+ {
+  "start": "0x00320070",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00320100",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0032033E",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00320FD0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00326AD0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00326C50",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00327690",
+  "note": "imm"
+ },
+ {
+  "start": "0x003276C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00327A90",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0032EE20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00332C10",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003420F0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00348190",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003500F0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00350970",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00357E20",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003584C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0035CFE0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0035E350",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0035FF00",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x00362140",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00366160",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00367710",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00369D80",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003701D0",
+  "note": "imm"
+ },
+ {
+  "start": "0x003C0100",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003CB1C0",
+  "note": "imm"
+ },
+ {
+  "start": "0x003CE5C0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003CE620",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003CE680",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003CF2B0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003CF4B0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003D0100",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003D010F",
+  "note": "function pointer (data)"
+ },
+ {
+  "start": "0x003D7780",
+  "note": "imm"
+ },
+ {
+  "start": "0x003E4E90",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x003F0050",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0041BB7F",
+  "note": "imm"
+ },
+ {
+  "start": "0x00423AB0",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x0042C76C",
+  "note": "imm"
+ },
+ {
+  "start": "0x0042C779",
+  "note": "imm"
+ },
+ {
+  "start": "0x00431430",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x00485400",
+  "note": "hidden by a longer neighbour"
+ },
+ {
+  "start": "0x014EB59F",
+  "note": "imm"
+ },
+ {
+  "start": "0x014EB6AB",
+  "note": "imm"
+ },
+ {
+  "start": "0x014EB6B2",
+  "note": "imm"
+ },
+ {
+  "start": "0x01528F66",
+  "note": "imm"
+ },
+ {
+  "start": "0x01620A20",
+  "note": "imm"
+ },
+ {
+  "start": "0x000EC330",
+  "note": "start after padding inside a longer neighbour, reached through a pointer (listed in public notes on this game)"
+ },
+ {
+  "start": "0x00360FA0",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AA3F8",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AA6D8",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AA9B8",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AACE8",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AB4C8",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AB778",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003ABA28",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AC338",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AC468",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ },
+ {
+  "start": "0x003AC598",
+  "sure": true,
+  "note": "clean prologue after zero padding, reached through a pointer table (listed in public notes on this game)"
+ }
+]

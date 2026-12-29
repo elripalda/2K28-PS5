@@ -1,0 +1,62 @@
+# NFL 2K28 for PS5: what must never be in a repository, and what is only built or private.
+# (There is no repository yet; this is here so that the first commit cannot take these along.)
+
+# The game and the mod: ISOs, executables, extracted files, and code translated from them
+*.iso
+*.xiso
+*.xbe
+disc-modded/
+lift/
+port/src/recomp/gen/
+port/gen-next/
+
+# Saves, logs and pictures from test runs (they come from the game)
+port/save*/
+port/logs/
+xbox_kernel.log
+port/xbox_kernel.log
+
+# Build output
+port/build/
+port/ps5/out/
+port/ps5/PPSA92028/
+
+# The owner's art: the cover, the logo, the home-screen pictures made from them
+port/ps5/art/
+port/ps5/sce_sys/
+port/ps5/hub/assets/hero.jpg
+port/ps5/hub/assets/logo.png
+launcher/assets/
+
+# A copy of the mod tools' source, kept for reference (it has its own repository)
+analysis/modtools-src/
+
+# Listings and backups made while working, not needed to build
+analysis/gh-tree.txt
+analysis/seed-*.before-*.json
+
+# Design mock-ups of the hub (they show the owner's art)
+launcher/
+
+# recomp/defjam-ps5 is a copy of the Def Jam PS5 port. Only what this build uses is kept:
+# the toolkit, the PS5 toolchain file, the shader compiler wrapper and a few host files.
+/recomp/defjam-ps5/*
+/recomp/defjam-ps5/.*
+!/recomp/defjam-ps5/LICENSE
+!/recomp/defjam-ps5/tools/
+!/recomp/defjam-ps5/ps5/
+/recomp/defjam-ps5/ps5/*
+!/recomp/defjam-ps5/ps5/cmake/
+/recomp/defjam-ps5/ps5/cmake/*
+!/recomp/defjam-ps5/ps5/cmake/ps5-toolchain.cmake
+!/recomp/defjam-ps5/ps5/include/
+!/recomp/defjam-ps5/ps5/shaderc/
+!/recomp/defjam-ps5/ps5/src/
+/recomp/defjam-ps5/ps5/src/*
+!/recomp/defjam-ps5/ps5/src/ps5_libc_compat.c
+!/recomp/defjam-ps5/ps5/src/ps5_profile.c
+!/recomp/defjam-ps5/ps5/src/ps5_gamewatch.c
+!/recomp/defjam-ps5/ps5/tools/
+/recomp/defjam-ps5/ps5/tools/*
+!/recomp/defjam-ps5/ps5/tools/gen_vk_loader.py
+!/recomp/defjam-ps5/ps5/tools/make_code_bin.py
