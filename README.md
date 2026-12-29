@@ -1,3 +1,5 @@
+![NFL 2K28, SoftDrinkTV Edition, for PS5: build 0.5](docs/banner.png)
+
 # SOFTDRINK 2K28-PS5
 
 **NFL 2K28 for PS5: the SOFTDRINK 2K28 project (ESPN NFL 2K5 for the Xbox, rebuilt for the 2026 season) running natively on a jailbroken PS5**, at 60 frames a second and up to 4K, with PlayStation button prompts and a hub that installs the game from your own ISO.

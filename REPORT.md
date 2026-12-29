@@ -353,6 +353,10 @@ the program since the build they played (the Controls page's wording, which stil
   points to RecompStore as the easiest install. The store had no page for PPSA92028 on 2026-12-29, so the badge links
   to the store's front page.
 
+- The README's banner (`docs/banner.png`, 2000x560) is drawn by `port/ps5/tools/make_banner.py`: the owner's logo, "PS5"
+  set to the logo's height and lean, and the build number from `PORT_VERSION` in a bar that carries on from the logo's.
+  Run it again when the version changes. The logo itself stays out of the repository; the banner holds it as a picture.
+
 ### Frame counter
 
 On by default on both (`PORT_FPS_METER=0` hides it; `port/src/frame_meter.c`): rate, average milliseconds, longest of the last 120 pictures, 1% low over 1,000, milliseconds the drawing thread worked, draw calls, and a graph with a line at 16.7 ms. WORK well under 16.7 while the rate is below 60 means the game's own code is late, not the drawing.
