@@ -18,5 +18,33 @@
  {
   "start": "0x01620A34",
   "note": "the same table"
+ },
+ {
+  "start": "0x015EF418",
+  "note": "the player card's page: its handler is named only by the page's descriptor at 0x015F3248, and the gap sweep had put a guess two bytes before it (a player's report and the Ubuntu copy, 2026-12-29)"
+ },
+ {
+  "start": "0x0150C0BC",
+  "note": "arm of the game's jump table at 0x00320C28 (the player card, by position) that the mod points at its own code (jt_mod_arms.py)"
+ },
+ {
+  "start": "0x0150C0CD",
+  "note": "the same table"
+ },
+ {
+  "start": "0x00320C16",
+  "note": "the same table: the game's own arm after the mod's three, which the lifter does not list"
+ },
+ {
+  "start": "0x0034C4FB",
+  "note": "arm of the game's jump table at 0x0034C6AC after one the mod points at its own code (jt_mod_arms.py)"
+ },
+ {
+  "start": "0x014E1C63",
+  "note": "second entry of a hand-written routine, named only by the table at 0x014E21D0 (entry_pointer_census.py)"
+ },
+ {
+  "start": "0x014E1CCF",
+  "note": "the same, by the table at 0x014E21E8"
  }
 ]

@@ -1353,6 +1353,8 @@ class Lifter:
         self.needs_cf = False
         self.needs_dynamic_flags = False  # Set per-function by translator (has adc/sbb)
         self.code_reader = None  # addr -> Instructions there; set by translator
+        # `push K` that ends a block in front of a bare `ret` -> K, for the function being lifted. [push/ret split]
+        self.push_ret_split = {}
         self._flag_reads = {}
         self.flag_returners = set()     # functions whose flags a caller reads
         self.flag_return_sites = set()  # the calls it reads them after
@@ -4448,14 +4450,19 @@ def lift_basic_block(lifter, bb, flag_state=None, condition_overrides=None):
         # address. Lifted as written it pushes the address and returns to the
         # C caller, so the target never runs.
         target = push_ret_target(insns, i)
+        alone = False
+        if target is None and i + 1 == len(insns):
+            # [push/ret split] the `ret` of the pair begins the next block: other branches return through it
+            target = lifter.push_ret_split.get(curr.address)
+            alone = target is not None
         if target is not None:
-            jump = _dc_replace(insns[i + 1], mnemonic="jmp", jump_target=target)
+            jump = _dc_replace(curr if alone else insns[i + 1], mnemonic="jmp", jump_target=target)
             stmts.extend(lifter.publish_flags_for(target))
             if lifter._is_external_target(target):
                 stmts.extend(lifter._lift_jmp(jump, []))
             else:  # no label is planned for a target inside this function
                 stmts.append(f"g_seh_ebp = ebp; RECOMP_ITAIL(0x{target:08X}u); return; /* push/ret */")
-            i += 2
+            i += 1 if alone else 2
             continue
         if i + 1 < len(insns):
             back = lifter.push_jmp_returns(insns[i:i + 2], lifter.func_start, lifter.func_end)

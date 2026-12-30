@@ -842,6 +842,28 @@ static NTSTATUS errno_to_status(int e)
     }
 }
 
+/* The host path of an OBJECT_ATTRIBUTES name. A name that is relative to an open directory (RootDirectory: the XDK's
+ * XDeleteSaveGame opens each file of a save through the handle of the save's folder) is taken under that folder's
+ * own host path, as the Win32 backend does with GetFinalPathNameByHandle. */
+static BOOL obj_host_path(PXBOX_OBJECT_ATTRIBUTES oa, const char *xbox_path, char *host_path, DWORD size)
+{
+    if (!xbox_path)
+        return FALSE;
+    if (oa && oa->RootDirectory && xbox_path[0] != '\\' && !(xbox_path[0] && xbox_path[1] == ':')) {
+        const char *root = w32_handle_path(oa->RootDirectory);
+        if (root && root[0]) {
+            size_t r = strlen(root);
+            int n = snprintf(host_path, size, "%s%s%s", root, root[r - 1] == '/' ? "" : "/", xbox_path);
+            if (n < 0 || (DWORD)n >= size)
+                return FALSE;
+            for (char *q = host_path + r; *q; q++)
+                if (*q == '\\') *q = '/';
+            return TRUE;
+        }
+    }
+    return xbox_translate_path(xbox_path, host_path, size);
+}
+
 NTSTATUS __stdcall xbox_NtCreateFile(
     PHANDLE FileHandle, ACCESS_MASK DesiredAccess,
     PXBOX_OBJECT_ATTRIBUTES ObjectAttributes, PXBOX_IO_STATUS_BLOCK IoStatusBlock,
@@ -855,7 +877,7 @@ NTSTATUS __stdcall xbox_NtCreateFile(
         return STATUS_INVALID_PARAMETER;
 
     const char* xbox_path = get_xbox_path(ObjectAttributes);
-    if (!xbox_path || !xbox_translate_path(xbox_path, host_path, MAX_PATH)) {
+    if (!obj_host_path(ObjectAttributes, xbox_path, host_path, MAX_PATH)) {
         xbox_log(XBOX_LOG_ERROR, XBOX_LOG_FILE, "NtCreateFile: path translation failed");
         return STATUS_OBJECT_PATH_NOT_FOUND;
     }
@@ -982,7 +1004,7 @@ NTSTATUS __stdcall xbox_NtDeleteFile(PXBOX_OBJECT_ATTRIBUTES ObjectAttributes)
 {
     char host_path[MAX_PATH];
     const char* xbox_path = get_xbox_path(ObjectAttributes);
-    if (!xbox_path || !xbox_translate_path(xbox_path, host_path, MAX_PATH))
+    if (!obj_host_path(ObjectAttributes, xbox_path, host_path, MAX_PATH))
         return STATUS_OBJECT_PATH_NOT_FOUND;
     XBOX_TRACE(XBOX_LOG_FILE, "NtDeleteFile: %s", host_path);
     if (unlink(host_path) == 0) return STATUS_SUCCESS;
@@ -1093,7 +1115,7 @@ NTSTATUS __stdcall xbox_NtSetInformationFile(
              * matches NT "delete on close" semantics exactly. */
             if (info->DeleteFile) {
                 const char* p = w32_handle_path(FileHandle);
-                if (p) unlink(p);
+                if (p && unlink(p) != 0) rmdir(p);      /* a folder: empty by now, its files went first */
             }
             IoStatusBlock->Status = STATUS_SUCCESS;
             return STATUS_SUCCESS;
@@ -1174,7 +1196,7 @@ NTSTATUS __stdcall xbox_NtQueryFullAttributesFile(
     if (!FileInformation)
         return STATUS_INVALID_PARAMETER;
     const char* xbox_path = get_xbox_path(ObjectAttributes);
-    if (!xbox_path || !xbox_translate_path(xbox_path, host_path, MAX_PATH))
+    if (!obj_host_path(ObjectAttributes, xbox_path, host_path, MAX_PATH))
         return STATUS_OBJECT_PATH_NOT_FOUND;
     if (stat(host_path, &st) != 0)
         return STATUS_OBJECT_NAME_NOT_FOUND;

@@ -2489,6 +2489,14 @@ class FunctionTranslator:
                          + " /* flags live on entry */")
         lines.append(f"")
 
+        # [push/ret split] a `push K; ret` pair is found in the function's own list of instructions, since a `ret`
+        # that other branches jump to begins a block of its own. Only where the two are next to each other in memory.
+        from .lifter import push_ret_target as _push_ret_target
+        self.lifter.push_ret_split = {
+            instructions[i].address: t for i in range(len(instructions) - 1)
+            if instructions[i].address + instructions[i].size == instructions[i + 1].address
+            for t in [_push_ret_target(instructions, i)] if t is not None}
+
         # Generate code for each basic block
         # Create a set of addresses that need labels
         label_addrs = set()

@@ -357,6 +357,66 @@ the program since the build they played (the Controls page's wording, which stil
   set to the logo's height and lean, and the build number from `PORT_VERSION` in a bar that carries on from the logo's.
   Run it again when the version changes. The logo itself stays out of the repository; the banner holds it as a picture.
 
+### Build 0.5.1 (2026-12-29): contracts, the owner's page, saving over a save, the player card
+
+Reports on 0.5: the owner's (re-negotiating a contract and MyNFL Status end the game) and one passed on from a player
+on a PS5 Pro, firmware 14.42 (about 30 minutes of play, "crashed a few times", and the player card hangs on a black
+screen; no log came with it). All three named faults reproduce in the Ubuntu copy. A fourth turned up while checking
+saves.
+
+- **Contracts and MyNFL Status** (`patch_push_ret_split.py`, the lifter). Both pages call the retail function at
+  `0x0006C080`, which the mod hooks with a jump to `0x01577F0B`:
+  `test ecx, ecx / je L / cmp dword [0x14FF750], 0 / jne L / mov eax, [ecx+0x100] / push 0x0006C08A / L: ret`.
+  `push K; ret` is the mod's way of jumping, and the lifter knew it, but only inside one block: here two branches
+  return through the same `ret`, so it begins a block of its own. The address was pushed, the `ret` took it for a
+  return address, nothing ran `0x0006C08A`, and the caller got its stack back 4 bytes low (`[ESP] after sub_0006C080
+  ... the last ret went to 0006C08A`); the game left through its own exit a moment later. The pair is now found in
+  the function's whole list of instructions. `push_ret_left.py` reads the generated C for any pair still left as
+  written: two before (this one and `0x0160426D`), none after.
+- **Saving over a save** (`patch_posix_root_dir.py`, kernel_file.c). Before it writes over a save the XDK deletes the
+  old one: it lists the save's folder and opens each file by its bare name with the folder's handle as
+  `RootDirectory`. The Win32 backend resolved that; the POSIX one (PS5, Linux) gave "EXTRA" to the path translator
+  as a whole path, so the delete failed and the game said "there are less than 0 blocks available" and kept the old
+  save. A first save always worked; every later save to the same name did not. Marking a folder for deletion also
+  removed nothing (`unlink` on a folder); `rmdir` is tried now.
+- **The player card** (`analysis/seed-observed.json`). `[ICALL] Failed to resolve VA 0x015EF418`: the card page's
+  handler is a GCC function with a stack-realigning start (`push edi / lea edi, [esp+8] / and esp, -16 / push
+  [edi-4] / push ebp / mov ebp, esp`), named only by the page's descriptor at `0x015F3248`. The function finder took
+  the `push ebp` in its middle for a start and the gap sweep made a three-instruction guess of the bytes before it,
+  two bytes early, so no function began at the real entry; and the descriptor itself lay inside another guess, so
+  the pointer scan never read it. Two scans for the same kind of miss:
+  `entry_pointer_census.py` (every aligned word and every immediate that points into the mod's code where no
+  function starts, and what the bytes there look like) found two more, the second entries of two hand-written
+  routines (`0x014E1C63`, `0x014E1CCF`); `jt_mod_arms.py` (jump tables of the game's own that the mod points at its
+  code) found two tables, `0x00320C28` (the card page chosen by the player's position: arms `0x0150C0BC`,
+  `0x0150C0CD` and the game's own `0x00320C16` after them) and `0x0034C6AC` (arm `0x0034C4FB`), where the lifter
+  stops listing arms at the first one outside the function and the rest go through the run-time lookup. All seven
+  addresses are seeds now.
+
+What was looked for and not found: uncovered stretches of the mod's code blocks are data (pointer tables and
+strings, next to no calls or returns in them); the `[RET]` lines of a 12-minute exhibition game are returns the
+rule already handles (`sub_0155D5F3` drops a frame and returns to `0x000E8B25` on purpose). The crashes in play that
+the PS5 Pro report mentions did not show in that game; they need the player's `logs` folder.
+
+Walked in the Ubuntu copy on the final build, with no `[ICALL]`, `[STUB]`, `[ESP]` or `[RET]` line from any of it (the two known ones at start-up apart):
+MyNFL Status; Roster & Contracts with View Contract, Re-negotiate Contract through an accepted offer (the cap room
+and the contract change), Release, Place on Trading Block and Begin Trade; Injured Reserve, Practice Squad, Cap
+Management, Team Needs, Trades and Player Progress; the player card from the roster for thirteen positions (T, QB,
+FB, RB, TE, LB, EDGE, DT, G, C, WR, SS, P), its Career, Awards and Contract tabs and the helmet button, and from
+Injured Reserve and Player Progress; Save MyNFL to a new name, then over that save twice ("successfully saved", the
+files' times change). Not walked: cards for CB, FS and K, VIP and playbook saves over old ones, and none of it on a
+console. Toolkit: 691 tests, the same 4 old failures; `test_push_ret_split.py` fails before the patch and passes after; the file backend has no test
+of its own, the save over a save in the Ubuntu copy is its check.
+
+The lifter change alone moved two lines of generated C (`recomp_0116.c`, `recomp_0120.c`); the seven seeds add nine
+functions (62,049) and shift 43 files. PS5 build: 0 errors, 412 imports as before, `eboot.bin` 114,718,621 bytes,
+SHA-256 `c5d1a24e...483ef9`, symbols `~/ps5/elf/0.5.1.elf`. The zip is `port/ps5/out/NFL-2K28-PS5-0.5.1.zip`,
+73,962,705 bytes, 62 files, SHA-256 `d1100378...989177`, made by the new `port/ps5/tools/make_zip.py` (the app's
+own parts by name, and it stops if a game file would get in); against 0.5's zip only `code.bin`, `eboot.bin` and
+`READ ME.txt` differ. `PORT_VERSION` is 0.5.1, the README, its banner and `RELEASE-NOTES-0.5.1.md` say so. Published on
+2026-12-30 at the owner's word, before any console result: the source on `main` and release `v0.5.1` with the zip. RecompStore
+has a page for the app now (`recompstore.com/game/PPSA92028`), so the README's badge links to it.
+
 ### Frame counter
 
 On by default on both (`PORT_FPS_METER=0` hides it; `port/src/frame_meter.c`): rate, average milliseconds, longest of the last 120 pictures, 1% low over 1,000, milliseconds the drawing thread worked, draw calls, and a graph with a line at 16.7 ms. WORK well under 16.7 while the rate is below 60 means the game's own code is late, not the drawing.

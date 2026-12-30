@@ -146,7 +146,7 @@ static void install_fault_handler(void)
 void host_stack_here(void) { fprintf(stderr, " (guest esp %08X)\n", g_esp); }
 
 /* ---- settings ----------------------------------------------------------------- */
-#define PORT_VERSION "0.5"
+#define PORT_VERSION "0.5.1"
 typedef struct { int lines, aa, aniso, fps, meter, perf, upscale, sharp, crt, buttons; } Settings;
 static Settings s_set = { 2160, 1, 16, 60, 1, 0, 1, 0, 0, 1 };
 static char s_cfg_path[512];

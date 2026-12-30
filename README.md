@@ -1,4 +1,4 @@
-![NFL 2K28, SoftDrinkTV Edition, for PS5: build 0.5](docs/banner.png)
+![NFL 2K28, SoftDrinkTV Edition, for PS5: build 0.5.1](docs/banner.png)
 
 # SOFTDRINK 2K28-PS5
 
@@ -9,14 +9,14 @@
 
 ## Get it on RecompStore
 
-[![Get it on RecompStore](https://recompstore.com/assets/press/badge-dark.svg)](https://recompstore.com/)
+[![Get it on RecompStore](https://recompstore.com/assets/press/badge-dark.svg)](https://recompstore.com/game/PPSA92028)
 
 **The easiest way to get it installed.** [RecompStore](https://recompstore.com/) is a free homebrew app store for jailbroken PS5. It installs and updates games, emulators, apps and tools right from the console: find **NFL 2K28** there, install it, and updates arrive the same way. You still bring your own ISO for the first run.
 
 > ### Built on SOFTDRINK 2K28 by Soft Drink TV
 > The game this plays is **[SOFTDRINK 2K28](https://github.com/cruuz/softdrink-2k28)**: the 2026 season built on top of ESPN NFL 2K5, with its teams, players, stadiums, MyNFL and MyCareer. It and **[2K5 Mod Studio](https://github.com/cruuz/2k-football-mod-tools)**, the tool that builds your ISO, are Soft Drink TV's work. This project only brings the finished game to the PS5.
 
-Current build: **0.5**. See the [release notes](RELEASE-NOTES-0.5.md).
+Current build: **0.5.1**. See the [release notes](RELEASE-NOTES-0.5.1.md); the first release was [0.5](RELEASE-NOTES-0.5.md).
 
 ## What's in it
 
@@ -41,14 +41,14 @@ This build is made from one exact SOFTDRINK 2K28 program (the Full edition; `def
 
 ### From RecompStore (easiest)
 
-1. Open [RecompStore](https://recompstore.com/) on your PS5, find **NFL 2K28** and install it.
+1. Open [RecompStore](https://recompstore.com/) on your PS5, find **[NFL 2K28](https://recompstore.com/game/PPSA92028)** and install it.
 2. Put your ISO on a USB drive, at the top or one folder down, and plug it into the console. (`/data/SOFTDRINK2K28/` and `/data/` are looked in too.)
 3. Start **NFL 2K28**. The hub opens.
 4. Go to **Install** (R1), choose your ISO and wait while the game's files are copied. Then press **Options** to start the game.
 
 ### By hand
 
-1. Download `NFL-2K28-PS5-0.5.zip` from [Releases](../../releases) and copy the `PPSA92028` folder to `/data/homebrew/` on your PS5.
+1. Download `NFL-2K28-PS5-0.5.1.zip` from [Releases](../../releases) and copy the `PPSA92028` folder to `/data/homebrew/` on your PS5.
 2. Start **NFL 2K28** from your homebrew launcher, then follow steps 2 to 4 above.
 
 To update by hand, copy the new `PPSA92028` folder over the old one. The installed game (`GameData`), your saves and your settings stay.
@@ -117,7 +117,7 @@ The game saves on its own "Xbox hard disk", which is `/data/SOFTDRINK2K28/save/`
 
 If a mode backs out to the menu, or the game closes, copy the `logs` folder from the app and open an issue with it, saying what you pressed. The log names what the game asked for and did not get, which is usually enough to fix it. Turning on **Performance Log** first helps with slowdowns.
 
-## Known in 0.5
+## Known in 0.5.1
 
 - Reported working on a PS5: exhibition games, MyNFL and MyCareer. Tried only on a PC test rig: NFL Moments and practice. Not tried at all: Situation, 2-Minute Drill, Tournament, and whole seasons
 - 2x anti-aliasing has not been tested
