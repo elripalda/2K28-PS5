@@ -495,7 +495,9 @@ console; a player's `logs/2k28.log.err` has the rate and the GPU's waits every t
 Toolkit: 691 tests, the same 4 old failures. PS5 build: 0 errors, 412 imports as before, `eboot.bin` 114,726,845
 bytes, SHA-256 `36391d21...32cabc`, symbols `~/ps5/elf/0.5.2.elf`. The zip is `port/ps5/out/NFL-2K28-PS5-0.5.2.zip`,
 73,968,246 bytes, 62 files, SHA-256 `89c370a6...fecec2`; against 0.5.1's only `READ ME.txt`, `2k28.cfg`, `code.bin`
-and `eboot.bin` differ. `2k28.cfg` lists the four switches that put each change back.
+and `eboot.bin` differ. `2k28.cfg` lists the four switches that put each change back. Published on 2026-12-30 at the owner's
+word ("release a patch"), before any console result: the source on `main` and release `v0.5.2` with the zip. RecompStore's
+page still listed 0.5 that day.
 
 ### Frame counter
 
