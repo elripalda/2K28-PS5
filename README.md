@@ -119,7 +119,7 @@ If a mode backs out to the menu, or the game closes, copy the `logs` folder from
 
 ## Known in 0.5.2
 
-- Reported working on a PS5: exhibition games, MyNFL and MyCareer. Tried only on a PC test rig: NFL Moments, practice, a simulated MyNFL season with its offseason, and the sound changes of 0.5.2 (measured, not listened to). Not tried at all: Situation, 2-Minute Drill, Tournament, and a season played game by game
+- Reported working on a PS5: exhibition games, MyNFL and MyCareer, and the sound of 0.5.2 (heard there and reported right). Tried only on a PC test rig: NFL Moments, practice, and a simulated MyNFL season with its offseason. Not tried at all: Situation, 2-Minute Drill, Tournament, and a season played game by game
 - Slow moments with a zoomed-out camera were reported on a base PS5 and have not been measured
 - 2x anti-aliasing has not been tested
 - Online play is not there

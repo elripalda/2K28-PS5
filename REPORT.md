@@ -470,7 +470,7 @@ Measured on recordings of the output (`RECOMP_APU_PCM`, never kept), each over m
 before, RMS -23.3 dB left and -25.4 right, peaks at full scale, the two channels 0.91 alike; after, -26.5 and -25.1,
 peak -0.9 dB, nothing at full scale, 0.003% of samples above the knee, 0.33 alike. The commentary gains 2.3 dB from
 the fold and 2.9 from the gain; the crowd loses 6.2 and gets 2.9 back. The voice thread costs 4.9% of one of this PC's
-cores with the filter on. **Nobody has listened to it.**
+cores with the filter on. Nobody had listened to it when it was published; see the console result below.
 
 **The polling loop** (`patch_ac97_ack_owned.py`, `port/src/hooks/ac97_bm.c`). `fault_handler` was 5.5% of the
 drawing thread in a profile. Counting what it answers (`g_port_fault_count`; with `LX_STATS=1` the busiest registers
@@ -498,6 +498,13 @@ bytes, SHA-256 `36391d21...32cabc`, symbols `~/ps5/elf/0.5.2.elf`. The zip is `p
 and `eboot.bin` differ. `2k28.cfg` lists the four switches that put each change back. Published on 2026-12-30 at the owner's
 word ("release a patch"), before any console result: the source on `main` and release `v0.5.2` with the zip. RecompStore's
 page still listed 0.5 that day.
+
+**Console result (2026-12-30, after publication).** Asked how 0.5.2 sounds on their PS5, the owner answered "Sounds
+right". So the build starts and runs on a console, and the new mix (the filter on the 3D voices, the fold, the gain)
+is right by ear there. That is all this result says. It does not give the console model or firmware, what was played
+or for how long, and it says nothing about the frame rate, the effect of the polling change, saves, or the two modes:
+those still have no console result for 0.5.2. Whether it settles the quiet commentary for the player who reported it
+is not known.
 
 ### Frame counter
 

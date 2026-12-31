@@ -34,7 +34,7 @@ Install it over 0.5 or 0.5.1: RecompStore updates it for you, or copy the `PPSA9
 
 ## Good to know
 
-- **Where this was checked.** On the PC test rig, which runs the PS5 program's own code. The sound was measured there, not listened to: levels, clipping and left/right balance come from recordings of the output. A result from a console is still to come.
+- **Where this was checked.** On the PC test rig, which runs the PS5 program's own code. The sound was measured there: levels, clipping and left/right balance come from recordings of the output. After release it was also heard on a PS5, where it sounds right (the project owner's report, 2026-12-30). That is the only console result for this build so far; nothing else in it has been confirmed on a console.
 - **Slow moments with a zoomed-out camera** were reported on a base PS5. That could not be measured without a console. If you see it, send `logs/2k28.log.err` from the app folder: it has the frame rate and what the graphics chip was waiting for, every two seconds.
 - **One game program.** This build is made from the SOFTDRINK 2K28 Full edition whose `default.xbe` has SHA-256 `d6a89dca...430030`, the same as 0.5.
 - **Not everything has been played.** Situation, 2-Minute Drill and Tournament have not been tried. A whole season played game by game has not been tried either; the season here was simulated.
