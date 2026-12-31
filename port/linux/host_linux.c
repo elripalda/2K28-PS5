@@ -6,6 +6,7 @@
  * it). LX_WINDOW=3840x2160 gives game-vk a window nobody sees, so the picture is composed and the hub drawn as on the
  * TV (RECOMP_WINDOW_SHOT saves what it shows). LX_HUB_KEYS = the hub's controller, see ps5_hub_pad. */
 #define _GNU_SOURCE
+#include <dlfcn.h>
 #include <execinfo.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -144,9 +145,35 @@ static void *stats_writer(void *unused)
         sleep(10);
         t = mmio_trap_fault_count(); n = mmio_trap_neighbour_count(); c = xbox_kernel_call_count();
         guest_turn_counts(&h, &k);
-        fprintf(stderr, "[STATS] 10 s: traps %llu (neighbour %llu), kernel calls %lld, hand-overs %llu, kicks %llu\n",
-                (unsigned long long)(t - t0), (unsigned long long)(n - n0), c - c0, (unsigned long long)(h - h0),
-                (unsigned long long)(k - k0));
+        {
+            extern volatile uint64_t g_port_fault_count;
+            static uint64_t f0;
+            uint64_t f = g_port_fault_count;
+            fprintf(stderr, "[STATS] 10 s: device accesses by fault %llu, traps %llu (neighbour %llu), kernel calls %lld, hand-overs %llu, kicks %llu\n",
+                    (unsigned long long)(f - f0), (unsigned long long)(t - t0), (unsigned long long)(n - n0), c - c0,
+                    (unsigned long long)(h - h0), (unsigned long long)(k - k0));
+            f0 = f;
+            {
+                extern struct port_fault_site { uint32_t va; uintptr_t pc; uint64_t n; } g_port_fault_sites[32];
+                int i, j;
+                for (j = 0; j < 10; j++) {              /* the ten busiest, then forget them all */
+                    int top = -1;
+                    Dl_info di;
+                    for (i = 0; i < 32; i++)
+                        if (g_port_fault_sites[i].n && (top < 0 || g_port_fault_sites[i].n > g_port_fault_sites[top].n))
+                            top = i;
+                    if (top < 0)
+                        break;
+                    memset(&di, 0, sizeof di);
+                    dladdr((void *)g_port_fault_sites[top].pc, &di);
+                    fprintf(stderr, "[STATS]   %8llu  register 0x%08X from %s+0x%lx\n", (unsigned long long)g_port_fault_sites[top].n,
+                            g_port_fault_sites[top].va, di.dli_sname ? di.dli_sname : "?",
+                            di.dli_saddr ? (unsigned long)(g_port_fault_sites[top].pc - (uintptr_t)di.dli_saddr) : 0ul);
+                    g_port_fault_sites[top].n = 0;
+                }
+                memset(g_port_fault_sites, 0, sizeof g_port_fault_sites);
+            }
+        }
         t0 = t; n0 = n; c0 = c; h0 = h; k0 = k;
     }
     return NULL;
@@ -155,6 +182,10 @@ static void *stats_writer(void *unused)
 int host_posix_run(int (*game_main)(void))
 {
     pthread_t th;
+    {
+        extern int g_port_fault_stats;
+        g_port_fault_stats = getenv("LX_STATS") != NULL;
+    }
     if (getenv("LX_STATS"))
         pthread_create(&th, NULL, stats_writer, NULL);
     if (getenv("LX_PROF")) {

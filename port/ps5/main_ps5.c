@@ -91,6 +91,26 @@ static void read_config(void)
 }
 
 /* ---- faults: the console's device registers are reached this way ------------ */
+volatile uint64_t g_port_fault_count;      /* accesses a device model answered here: each one cost a signal */
+/* With g_port_fault_stats set (before any other thread starts): which registers those were and where the code that
+ * touched them is. Best effort, no lock: for a heartbeat line, not for counting. */
+int g_port_fault_stats;
+struct port_fault_site { uint32_t va; uintptr_t pc; uint64_t n; } g_port_fault_sites[32];
+static void fault_note(uint32_t va, uintptr_t pc)
+{
+    int i, low = 0;
+    for (i = 0; i < 32; i++) {
+        if (g_port_fault_sites[i].va == va && g_port_fault_sites[i].pc == pc) {
+            g_port_fault_sites[i].n++;
+            return;
+        }
+        if (g_port_fault_sites[i].n < g_port_fault_sites[low].n)
+            low = i;
+    }
+    g_port_fault_sites[low].va = va;
+    g_port_fault_sites[low].pc = pc;
+    g_port_fault_sites[low].n = 1;
+}
 static void fault_handler(int sig, siginfo_t *si, void *ctx)
 {
     uintptr_t addr = (uintptr_t)si->si_addr, rel = addr - (uintptr_t)g_xbox_mem_offset;
@@ -98,8 +118,13 @@ static void fault_handler(int sig, siginfo_t *si, void *ctx)
     static volatile int reported;
 
     if ((sig == SIGBUS || sig == SIGSEGV) && g_xbox_mem_offset && rel <= 0xFFFFFFFFu) {
-        if (port_device_fault(ctx, addr, va, 0))
+        uintptr_t pc0 = g_port_fault_stats ? (uintptr_t)mmio_trap_pc(ctx) : 0;
+        if (port_device_fault(ctx, addr, va, 0)) {
+            g_port_fault_count++;
+            if (g_port_fault_stats)
+                fault_note(va, pc0);
             return;
+        }
     }
     if ((sig == SIGBUS || sig == SIGSEGV) && mmio_trap_neighbour(ctx, addr))
         return;
@@ -146,7 +171,7 @@ static void install_fault_handler(void)
 void host_stack_here(void) { fprintf(stderr, " (guest esp %08X)\n", g_esp); }
 
 /* ---- settings ----------------------------------------------------------------- */
-#define PORT_VERSION "0.5.1"
+#define PORT_VERSION "0.5.2"
 typedef struct { int lines, aa, aniso, fps, meter, perf, upscale, sharp, crt, buttons; } Settings;
 static Settings s_set = { 2160, 1, 16, 60, 1, 0, 1, 0, 0, 1 };
 static char s_cfg_path[512];
@@ -427,5 +452,8 @@ int main(void)
     default_env("RECOMP_GUEST_CPU", "1");
     default_env("RECOMP_NET_LINK", "0");
     default_env("RECOMP_USB_PADS", "1");
+    default_env("RECOMP_APU_MIXDOWN", "fold");      /* centre and rears folded to both sides, effect sends left out */
+    default_env("RECOMP_APU_HRTF", "1");            /* the 3D voices' head-related filter, as the game sets it */
+    default_env("RECOMP_APU_GAIN", "1.4");          /* the mix now peaks 3.5 dB under full scale: 3 dB of that back */
     return host_posix_run(host_main);
 }

@@ -1,4 +1,4 @@
-![NFL 2K28, SoftDrinkTV Edition, for PS5: build 0.5.1](docs/banner.png)
+![NFL 2K28, SoftDrinkTV Edition, for PS5: build 0.5.2](docs/banner.png)
 
 # SOFTDRINK 2K28-PS5
 
@@ -16,7 +16,7 @@
 > ### Built on SOFTDRINK 2K28 by Soft Drink TV
 > The game this plays is **[SOFTDRINK 2K28](https://github.com/cruuz/softdrink-2k28)**: the 2026 season built on top of ESPN NFL 2K5, with its teams, players, stadiums, MyNFL and MyCareer. It and **[2K5 Mod Studio](https://github.com/cruuz/2k-football-mod-tools)**, the tool that builds your ISO, are Soft Drink TV's work. This project only brings the finished game to the PS5.
 
-Current build: **0.5.1**. See the [release notes](RELEASE-NOTES-0.5.1.md); the first release was [0.5](RELEASE-NOTES-0.5.md).
+Current build: **0.5.2**. See the [release notes](RELEASE-NOTES-0.5.2.md); before it came [0.5.1](RELEASE-NOTES-0.5.1.md) and [0.5](RELEASE-NOTES-0.5.md).
 
 ## What's in it
 
@@ -48,7 +48,7 @@ This build is made from one exact SOFTDRINK 2K28 program (the Full edition; `def
 
 ### By hand
 
-1. Download `NFL-2K28-PS5-0.5.1.zip` from [Releases](../../releases) and copy the `PPSA92028` folder to `/data/homebrew/` on your PS5.
+1. Download `NFL-2K28-PS5-0.5.2.zip` from [Releases](../../releases) and copy the `PPSA92028` folder to `/data/homebrew/` on your PS5.
 2. Start **NFL 2K28** from your homebrew launcher, then follow steps 2 to 4 above.
 
 To update by hand, copy the new `PPSA92028` folder over the old one. The installed game (`GameData`), your saves and your settings stay.
@@ -117,9 +117,10 @@ The game saves on its own "Xbox hard disk", which is `/data/SOFTDRINK2K28/save/`
 
 If a mode backs out to the menu, or the game closes, copy the `logs` folder from the app and open an issue with it, saying what you pressed. The log names what the game asked for and did not get, which is usually enough to fix it. Turning on **Performance Log** first helps with slowdowns.
 
-## Known in 0.5.1
+## Known in 0.5.2
 
-- Reported working on a PS5: exhibition games, MyNFL and MyCareer. Tried only on a PC test rig: NFL Moments and practice. Not tried at all: Situation, 2-Minute Drill, Tournament, and whole seasons
+- Reported working on a PS5: exhibition games, MyNFL and MyCareer. Tried only on a PC test rig: NFL Moments, practice, a simulated MyNFL season with its offseason, and the sound changes of 0.5.2 (measured, not listened to). Not tried at all: Situation, 2-Minute Drill, Tournament, and a season played game by game
+- Slow moments with a zoomed-out camera were reported on a base PS5 and have not been measured
 - 2x anti-aliasing has not been tested
 - Online play is not there
 - The PS5 home screen shows the name as text; a logo there is not possible for a homebrew app as far as is known

@@ -991,9 +991,13 @@ static void report_traps(void)
 {
     uintptr_t a[8], p[8];
     mmio_trap_last_faults(a, p);
-    ps5_logf("[PS5]   traps %llu (neighbour pages %llu)\n",
-             (unsigned long long)mmio_trap_fault_count(),
-             (unsigned long long)mmio_trap_neighbour_count());
+    {
+        extern volatile uint64_t g_port_fault_count;
+        ps5_logf("[PS5]   device accesses by fault %llu so far, traps %llu (neighbour pages %llu)\n",
+                 (unsigned long long)g_port_fault_count,
+                 (unsigned long long)mmio_trap_fault_count(),
+                 (unsigned long long)mmio_trap_neighbour_count());
+    }
     (void)a; (void)p;
 }
 

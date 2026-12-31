@@ -371,6 +371,7 @@ void mcpx_apu_monitor_frame(MCPXAPUState *d)
         static int acc_n;
         static int level = -1;
         static int peak, periods;
+        static int s_level_span;          /* RECOMP_APU_LEVEL=<seconds>: how long the reports go on */
         int buf_size = xa2_get_buffer_size();
         int chunk = MIXER_FRAME_SAMPLES, i;
 
@@ -379,6 +380,8 @@ void mcpx_apu_monitor_frame(MCPXAPUState *d)
         if (level < 0) {
             extern int g_apu_route_on;
             level = getenv("RECOMP_APU_LEVEL") != NULL;
+            if (level && atoi(getenv("RECOMP_APU_LEVEL")) > 1)
+                s_level_span = atoi(getenv("RECOMP_APU_LEVEL"));
             g_apu_route_on = level;
         }
         if (g_audio_muted)
@@ -428,7 +431,7 @@ void mcpx_apu_monitor_frame(MCPXAPUState *d)
         }
         if (level && ++periods >= 48000 / MIXER_FRAME_SAMPLES) {
             static int lines;
-            if (lines++ < 600)
+            if (lines++ < (s_level_span ? s_level_span : 600))
             {
                 extern int mcpx_apu_vp_count_voices(MCPXAPUState *d);
                 extern int g_xa2_dropped, g_xa2_starved;
@@ -444,11 +447,19 @@ void mcpx_apu_monitor_frame(MCPXAPUState *d)
                             (long long)(g_apu_trap_stall_us / 1000));
                 g_xa2_dropped = g_xa2_starved = 0;
             }
-            if (lines % 5 == 1 && lines < 120) {
+            if (lines % 5 == 1 && lines < (s_level_span ? s_level_span : 120)) {
                 extern void mcpx_apu_vp_dump_voices(MCPXAPUState *d);
                 extern void mcpx_apu_vp_dump_routing(void);
                 mcpx_apu_vp_dump_voices(d);
                 mcpx_apu_vp_dump_routing();
+                {
+                    char hb[160]; int hn = 0, hi;
+                    for (hi = 0; hi < 32; hi++)
+                        hn += snprintf(hb + hn, sizeof hb - (size_t)hn, "%d", d->vp.submix_headroom[hi]);
+                    fprintf(stderr, "[APU]   headroom: hrtf %d (bins %d %d %d %d), mixbins 0..31 %s\n",
+                            d->vp.hrtf_headroom, d->vp.hrtf_submix[0], d->vp.hrtf_submix[1],
+                            d->vp.hrtf_submix[2], d->vp.hrtf_submix[3], hb);
+                }
             }
             peak = 0;
             periods = 0;

@@ -417,6 +417,86 @@ own parts by name, and it stops if a game file would get in); against 0.5's zip 
 2026-12-30 at the owner's word, before any console result: the source on `main` and release `v0.5.1` with the zip. RecompStore
 has a page for the app now (`recompstore.com/game/PPSA92028`), so the README's badge links to it.
 
+### Build 0.5.2 (2026-12-30): the sound mix, a polling loop, and what the reports were
+
+Reports passed on by the owner after 0.5.1 went out (the store still listed 0.5): a player on a PS5 who can neither
+delete a save nor save over one (two photos: "deleting ... failed" and "less than 0 blocks available"); a player on a
+base PS5, firmware 14.42, for whom the commentary is too quiet whatever the settings and the frame rate drops with a
+zoomed-out camera; crashes in MyCareer and MyNFL; and a wish for more stability and speed in general. No log came
+with any of it. Everything below was done in the Ubuntu copy.
+
+**What turned out to be 0.5.** Deleting a save and saving over one both go through `XDeleteSaveGame`, the fault
+0.5.1 fixed (`patch_posix_root_dir.py`); the two photos show exactly its messages. Checked on 0.5.1: Delete from
+Options, Load / Save ("deleted ... successfully", the folder is gone); saving over a MyNFL save, a MyCareer save and a
+VIP file. No crash was found in either mode: MyCareer as an undrafted free agent (create player, choose team, sign)
+to the hub, every hub entry (schedule, practice settings, the card, upgrades, trade + release, the five Around the
+League pages, settings, save), one whole game as a starter (0-0 after overtime) and back to the hub with the result
+and 25 XP; MyNFL from a save through one whole game (3-0) to the schedule with its box score, Gameplan (depth chart,
+playbook manager, coach's card, coach gameplan), weekly preparation (scouting's four pages, set schedule, add
+to a day), a simulated preseason, season and playoffs, and the whole offseason with each period opened: retirements
+(talk him out of it), re-signings (an offer), the free-agent wire (an offer), the combine (scouting hours), the draft
+(simulated to the pick, a player drafted, the CPU finishing it), undrafted free agents (an offer accepted), into the
+second season's schedule. `monkey.sh` (scratchpad) pressed random buttons into five runs, about 10,700 presses over
+two hours, from the main menu, the MyNFL hub, the MyCareer hub, weekly preparation and the offseason list, and saved
+the screen at every new kind of warning line: none ended a run. The lines it met are returns the rule handles and five
+helpers that leave a value on the caller's stack on purpose (the mod replaces a `push imm32` by a call to a routine
+that ends `pop eax / push value / jmp eax` or `xchg [esp], eax / jmp eax`: `sub_014EE9E3`, `sub_01564C80`,
+`sub_014EEA70`, `sub_01546100`, `sub_01569FA0`; the `[ESP]` line reads "-4 beyond the return address" and the
+`ret` went to the call site). The reported mode crashes match the three 0.5.1 fixed. Runs here end after an hour by
+`lxl.sh`'s own watchdog (`RECOMP_WATCHDOG_SECS=3600`), which is not a fault.
+
+**The commentary** (`patch_apu_hrtf.py`, `patch_apu_fold.py`; `RECOMP_APU_LEVEL=<seconds>` from
+`patch_apu_level_span.py` is what measured it). With everything but TV Broadcast Volume at 0, one voice is left: 2D
+voice 0x46, sent to the front right and the centre mixbins and to nothing else (raw volumes `0:FFF 1:30A 2:2B8`); the
+slider moves its gain (65 to 100: 0.143 to 0.177). So the setting works; the balance around it was wrong, in two ways.
+
+- The game gives every 3D voice (crowd, field) a head-related filter through `NV1BA0_PIO_SET_VOICE_TAR_HRTF` (364
+  voice frames with a filter set in one five-second report, none without). The toolkit carries xemu's filter but had
+  it off in its settings stub; xemu has it on by default. Unfiltered, the 3D voices carried about four times the
+  energy (6.2 dB: 1,275 to 1,362 a report in each of mixbins 6 and 7, against 320 with the filter) and the output sat at
+  full scale for 13 to 19 seconds of each eight to ten minutes. The filter also has two outputs, one an ear, and the
+  mix took the left one for every send, so every 3D voice was in the middle; the four HRTF mixbins are 6, 8, 7, 9
+  (left, left, right, right), and each pair now takes its own ear. `RECOMP_APU_HRTF=1`, set by the port.
+- The DSP is a stub, and the mixdown that stands in for it puts even mixbins left and odd ones right: the centre (2)
+  in the left channel only, the subwoofer (3) in the right only, the reverb send (10) dry on the left. This game pans
+  its 2D voices itself over five speakers whatever the console's speaker setting (the raw sends of voice 0x49 move
+  through front left, centre, front right and the rears) and leaves the fold to the sound chip.
+  `RECOMP_APU_MIXDOWN=fold` folds the six speaker bins and the 3D voices' four to two channels (centre and rears at
+  0.7071, subwoofer at 0.5) and leaves the effect sends out.
+- `RECOMP_APU_GAIN=1.4` gives back 3 dB of what the filter took, with a soft knee above three quarters of full scale
+  in place of the hard clip (a quotient, not `tanhf`: the first version made the PS5 program import a 413th symbol).
+
+Measured on recordings of the output (`RECOMP_APU_PCM`, never kept), each over minutes of play in an exhibition game:
+before, RMS -23.3 dB left and -25.4 right, peaks at full scale, the two channels 0.91 alike; after, -26.5 and -25.1,
+peak -0.9 dB, nothing at full scale, 0.003% of samples above the knee, 0.33 alike. The commentary gains 2.3 dB from
+the fold and 2.9 from the gain; the crowd loses 6.2 and gets 2.9 back. The voice thread costs 4.9% of one of this PC's
+cores with the filter on. **Nobody has listened to it.**
+
+**The polling loop** (`patch_ac97_ack_owned.py`, `port/src/hooks/ac97_bm.c`). `fault_handler` was 5.5% of the
+drawing thread in a profile. Counting what it answers (`g_port_fault_count`; with `LX_STATS=1` the busiest registers
+and the code that touched them): nine AC'97 bus-master control registers, each about 3,000 times a second. The thread
+that runs the game's graphics commands clears their reset bit on every pass of its loop, for titles whose reset
+handshake waits on plain memory; this port traps those two pages (a reset written there never reads back set), so
+every read was a signal: about 30,000 a second in play, 200,000 to 440,000 a second in the menus and during
+start-up. The port now tells the runtime it owns the pages (`g_ac97_cr_owned`) and the loop leaves them alone: 2,000
+to 8,000 a second are left, the game's own (DirectSound on the APU, Direct3D on PGRAPH). `PORT_AC97_POLL=1` brings
+the polling back. Frame rate could not be compared here (three copies drawing in software share the cores, and the
+two builds side by side gave 12 to 16 and 9 to 15 pictures a second in different scenes); the system time of the
+thread fell by 0.7 s in 40 s. On a console the saving is the signals themselves; it has not been measured. The PS5's
+heartbeat line printed a counter that this path never moved ("traps 0"); it prints the real one now.
+
+**Looked at and left alone.** Texture memory (`patch_texture_age.py`): the cache holds 250 to 600 textures of about
+25 to 66 MiB in play, about 75 new ones a minute; full, a few hundred MiB. The growth of the Ubuntu copy's memory in
+play (1.9 to 2.8 GB) is the software renderer's own: 1.7 GB anonymous, against 147 MB for the console's memory. A
+`[TEX]` line now reports the cache every 30 seconds, and `RECOMP_TEX_IDLE_SECS` releases unused textures (off unless
+set; a game at 45 s drew correctly). The frame-rate drop with a zoomed-out camera could not be measured without a
+console; a player's `logs/2k28.log.err` has the rate and the GPU's waits every two seconds.
+
+Toolkit: 691 tests, the same 4 old failures. PS5 build: 0 errors, 412 imports as before, `eboot.bin` 114,726,845
+bytes, SHA-256 `36391d21...32cabc`, symbols `~/ps5/elf/0.5.2.elf`. The zip is `port/ps5/out/NFL-2K28-PS5-0.5.2.zip`,
+73,968,246 bytes, 62 files, SHA-256 `89c370a6...fecec2`; against 0.5.1's only `READ ME.txt`, `2k28.cfg`, `code.bin`
+and `eboot.bin` differ. `2k28.cfg` lists the four switches that put each change back.
+
 ### Frame counter
 
 On by default on both (`PORT_FPS_METER=0` hides it; `port/src/frame_meter.c`): rate, average milliseconds, longest of the last 120 pictures, 1% low over 1,000, milliseconds the drawing thread worked, draw calls, and a graph with a line at 16.7 ms. WORK well under 16.7 while the rate is below 60 means the game's own code is late, not the drawing.

@@ -1,4 +1,4 @@
-NFL 2K28 for PS5, build 0.5.1
+NFL 2K28 for PS5, build 0.5.2
 =============================
 
 The SOFTDRINK 2K28 project (ESPN NFL 2K5 rebuilt for the 2026 season), running natively

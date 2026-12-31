@@ -133,6 +133,43 @@ static uint32_t dsp_doorbell_from_sge(MCPXAPUState *d)
     return 0x80000000u + page0 + 0x810u;
 }
 
+/* [apu gain] RECOMP_APU_GAIN=<factor>: the finished mix scaled, and a soft knee in place of the hard clip. */
+static float mcpx_apu_out_gain(void)
+{
+    static float gain = -1.0f;
+    if (gain < 0.0f) {
+        const char *e = getenv("RECOMP_APU_GAIN");
+        gain = (e && *e) ? (float)atof(e) : 0.0f;
+        if (gain < 0.0f || gain > 8.0f)
+            gain = 0.0f;
+        if (gain > 0.0f)
+            fprintf(stderr, "[APU] output gain %.2f, soft knee\n", gain);
+    }
+    return gain;
+}
+static float apu_soft_limit(float x)
+{
+    float a = x < 0.0f ? -x : x;
+    if (a <= 0.75f)
+        return x;
+    a = (a - 0.75f) * 4.0f;                 /* t/(1+t): the slope is 1 at the knee and the curve never reaches 1 */
+    a = 0.75f + 0.25f * a / (1.0f + a);     /* (no tanhf: nothing new for the PS5 to import) */
+    return x < 0.0f ? -a : a;
+}
+
+/* [apu fold] RECOMP_APU_MIXDOWN=fold: the six speaker bins and the 3D voices' four folded to stereo. */
+static int mcpx_apu_mixdown_fold(void)
+{
+    static int on = -1;
+    if (on < 0) {
+        const char *e = getenv("RECOMP_APU_MIXDOWN");
+        on = e && !strcmp(e, "fold");
+        if (on)
+            fprintf(stderr, "[APU] mixdown: speaker bins folded to stereo\n");
+    }
+    return on;
+}
+
 void mcpx_apu_dsp_ack_poll(MCPXAPUState *d)
 {
     int i;
@@ -247,7 +284,11 @@ void mcpx_apu_dsp_frame(MCPXAPUState *d,
              * counts. This is not what a real EP does; it is the cheapest
              * mixdown that stops discarding audio. */
             float left, right;
-            if (mcpx_apu_mixdown_six()) {
+            if (mcpx_apu_mixdown_fold()) {
+                float c = 0.7071f * mixbins[2][i] + 0.5f * mixbins[3][i];
+                left = mixbins[0][i] + c + 0.7071f * mixbins[4][i] + mixbins[6][i] + 0.7071f * mixbins[8][i];
+                right = mixbins[1][i] + c + 0.7071f * mixbins[5][i] + mixbins[7][i] + 0.7071f * mixbins[9][i];
+            } else if (mcpx_apu_mixdown_six()) {
                 float c = 0.7071f * mixbins[2][i] + 0.5f * mixbins[3][i];
                 left = 0.7f * (mixbins[0][i] + c + 0.7071f * mixbins[4][i]);
                 right = 0.7f * (mixbins[1][i] + c + 0.7071f * mixbins[5][i]);
@@ -261,6 +302,13 @@ void mcpx_apu_dsp_frame(MCPXAPUState *d,
             } else {
                 left = mixbins[0][i];
                 right = mixbins[1][i];
+            }
+            {
+                float og = mcpx_apu_out_gain();
+                if (og > 0.0f) {
+                    left = apu_soft_limit(left * og);
+                    right = apu_soft_limit(right * og);
+                }
             }
             /* Clamp to [-1, 1] range */
             if (left > 1.0f) left = 1.0f;

@@ -405,6 +405,9 @@ static const struct { uint32_t offset; uint32_t idle_mask; } NV2A_IDLE[] = {
 #define AC97_RR           0x02u
 
 static void *g_ac97_page = NULL;      /* host address of the trapped page */
+/* [ac97 owned] Set by a port whose own handler answers the AC'97 bus-master pages (they are unmapped, and a reset
+ * never reads back set there): the ack loop's reads of them would each be a fault. */
+volatile LONG g_ac97_cr_owned;
 static void *g_ac97_veh  = NULL;
 static RECOMP_TLS int s_ac97_stepping = 0;
 
@@ -1827,7 +1830,7 @@ static DWORD WINAPI nv2a_ack_thread(LPVOID param)
          * well outside the 512 KB the APU trap covers, so this is unaffected by
          * whether that trap is armed.
          */
-        if (g_mcpx_regs) {
+        if (g_mcpx_regs && !g_ac97_cr_owned) {
             static const uint32_t AC97_CR[] = {
                 0x40010Bu, 0x40011Bu, 0x40012Bu, 0x40013Bu,
                 0x40014Bu, 0x40015Bu, 0x40016Bu, 0x40017Bu,

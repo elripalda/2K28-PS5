@@ -32,6 +32,7 @@
 #include "../host.h"
 #include <stdint.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "mmio_decode.h"
@@ -149,6 +150,12 @@ void ac97_bm_init(ptrdiff_t mem_offset)
         DWORD old = 0;
 
         memcpy(s_pages[s_page_count].shadow, HOST_VIEW(native), AC97_PAGE);
+        {
+            /* A reset left pending in the plain memory would stay pending for ever in the shadow. */
+            uint32_t off;
+            for (off = 0x100u + AC97_BM_CR; off < 0x200u; off += 0x10u)
+                s_pages[s_page_count].shadow[off] &= (uint8_t)~AC97_CR_RR;
+        }
         s_pages[s_page_count].base = bases[i];
         /* Polling threads are already running. Publish initialized ownership
          * before protection can fault, as the NV2A page setup does. */
@@ -162,6 +169,13 @@ void ac97_bm_init(ptrdiff_t mem_offset)
         }
     }
 
+    if (s_page_count == 2 && !(getenv("PORT_AC97_POLL") && atoi(getenv("PORT_AC97_POLL")))) {
+        /* Both pages answer here, and a reset never reads back set: the runtime's drawing thread need not look
+         * (each look was a fault, nine a pass of its loop: about 30,000 a second in play). PORT_AC97_POLL=1 lets
+         * it look again, as builds up to 0.5.1 did. */
+        extern volatile LONG g_ac97_cr_owned;
+        InterlockedExchange(&g_ac97_cr_owned, 1);
+    }
     if (s_page_count)
         fprintf(stderr, "  AC97: %ld bus-master page(s) trapped from 0x%08X "
                         "(channel resets report complete)\n",

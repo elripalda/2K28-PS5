@@ -1019,13 +1019,28 @@ static int vrs_fill(MCPXAPUState *d, uint16_t v, VoiceResampler *r)
     return r->n > keep;
 }
 
-struct apu_route { double energy; float gain; uint8_t bin; };
+struct apu_route { double energy; float gain; uint8_t bin; uint16_t vol; uint8_t seen; };
 struct apu_route g_apu_route[MCPX_HW_MAX_VOICES][8];
+/* [apu hrtf] RECOMP_APU_HRTF=0/1: the 3D voices' head-related filter. Counted for the routing report. */
+unsigned long long g_apu_hrtf_frames, g_apu_plain3d_frames;
+static int apu_hrtf_on(void)
+{
+    static int on = -1;
+    if (on < 0) {
+        const char *e = getenv("RECOMP_APU_HRTF");
+        on = (e && *e) ? (atoi(e) != 0) : 0;
+        fprintf(stderr, "[APU] HRTF filter for 3D voices: %s\n", on ? "on" : "off");
+    }
+    return on;
+}
 int g_apu_route_on;
 
 /* Print and clear the routing table: every voice slot that carried sound. */
 void mcpx_apu_vp_dump_routing(void)
 {
+    fprintf(stderr, "[APU]   3D voice frames with an HRTF filter set %llu, without %llu (filter %s)\n",
+            g_apu_hrtf_frames, g_apu_plain3d_frames, apu_hrtf_on() ? "on" : "off");
+    g_apu_hrtf_frames = g_apu_plain3d_frames = 0;
     for (int v = 0; v < MCPX_HW_MAX_VOICES; v++)
         for (int b = 0; b < 8; b++)
             if (g_apu_route[v][b].energy > 0.0) {
@@ -1033,6 +1048,13 @@ void mcpx_apu_vp_dump_routing(void)
                         v, b, g_apu_route[v][b].bin, g_apu_route[v][b].gain,
                         g_apu_route[v][b].energy, 10);
                 g_apu_route[v][b].energy = 0.0;
+                if (v >= 64) {      /* a 2D voice: all eight sends as the title set them (raw volume: 0 loudest, 0xFFF silent) */
+                    char rb[128]; int rn = 0, k;
+                    for (k = 0; k < 8; k++)
+                        rn += snprintf(rb + rn, sizeof rb - (size_t)rn, " %d:%03X", g_apu_route[v][k].bin, g_apu_route[v][k].vol);
+                    if (!g_apu_route[v][0].seen++ || b == 0)
+                        fprintf(stderr, "[APU]     voice 0x%02X sends, bin:raw volume%s%c", v, rb, 10);
+                }
             }
 }
 
@@ -1269,12 +1291,19 @@ static void voice_process(MCPXAPUState *d,
     }
 
     /* HRTF processing for 3D voices */
-    if (v < MCPX_HW_MAX_3D_VOICES && g_config.audio.hrtf) {
+    int hrtf_ears = 0;
+    if (v < MCPX_HW_MAX_3D_VOICES) {
         uint16_t hrtf_handle =
             (uint16_t)voice_get_mask(d, v, NV_PAVS_VOICE_CFG_HRTF_TARGET,
                                      NV_PAVS_VOICE_CFG_HRTF_TARGET_HANDLE);
         if (hrtf_handle != HRTF_NULL_HANDLE) {
-            hrtf_filter_process(&d->vp.filters[v].hrtf, samples, samples);
+            g_apu_hrtf_frames++;
+            if (apu_hrtf_on()) {
+                hrtf_filter_process(&d->vp.filters[v].hrtf, samples, samples);
+                hrtf_ears = 1;
+            }
+        } else {
+            g_apu_plain3d_frames++;
         }
     }
 
@@ -1282,6 +1311,8 @@ static void voice_process(MCPXAPUState *d,
     for (int b = 0; b < 8; b++) {
         float g = ea_value;
         float hr;
+        /* [apu hrtf ears] the filter's left ear feeds the first two HRTF mixbins, its right ear the other two */
+        unsigned int sch = (hrtf_ears && b < 4) ? (unsigned int)(b >> 1) : (unsigned int)b % channels;
         if ((v < MCPX_HW_MAX_3D_VOICES) && (b < 4)) {
             hr = (float)(1 << d->vp.hrtf_headroom);
         } else {
@@ -1289,7 +1320,7 @@ static void voice_process(MCPXAPUState *d,
         }
         g *= attenuate(vol[b]) / hr;
         for (int i = 0; i < NUM_SAMPLES_PER_FRAME; i++) {
-            mixbins[bin[b]][i] += g * samples[i][b % channels];
+            mixbins[bin[b]][i] += g * samples[i][sch];
         }
         {
             /* RECOMP_APU_LEVEL: what each voice sends where (routing report). */
@@ -1297,10 +1328,11 @@ static void voice_process(MCPXAPUState *d,
             if (g_apu_route_on) {
                 double e = 0.0;
                 for (int i = 0; i < NUM_SAMPLES_PER_FRAME; i++)
-                    e += (double)samples[i][b % channels] * samples[i][b % channels];
+                    e += (double)samples[i][sch] * samples[i][sch];
                 g_apu_route[v][b].energy += e * g * g;
                 g_apu_route[v][b].bin = (uint8_t)bin[b];
                 g_apu_route[v][b].gain = g;
+                g_apu_route[v][b].vol = vol[b];
             }
         }
     }

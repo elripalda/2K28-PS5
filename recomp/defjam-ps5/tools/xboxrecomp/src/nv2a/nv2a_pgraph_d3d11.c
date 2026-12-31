@@ -838,6 +838,7 @@ static struct {
     ULONGLONG checked_ms;
     ULONGLONG used_ms;                  /* last bound, for eviction */
     uint32_t levels;                    /* mip levels it was made with */
+    uint32_t est_bytes;                 /* [texture age] about what it holds on the graphics chip */
 } s_ready_tex[READY_TEX_CACHE];
 static int s_ready_tex_count;
 /* Found by guest address through a hash: head and next hold slot + 1, 0 ends a chain. */
@@ -856,6 +857,68 @@ static void ready_unlink(int slot)
         at = &s_ready_next[*at - 1];
     if (*at)
         *at = s_ready_next[slot];
+}
+
+/* [texture age] Let go of textures the title has not bound for a while. */
+static uint64_t s_ready_bytes;
+static unsigned s_ready_live, s_ready_aged;
+static unsigned ready_idle_ms(void)
+{
+    static long ms = -1;
+    if (ms < 0) {
+        const char *e = getenv("RECOMP_TEX_IDLE_SECS");
+        long s = (e && *e) ? strtol(e, NULL, 10) : 0;
+        ms = s <= 0 ? 0 : (s > 86400 ? 86400 : s) * 1000;
+    }
+    return (unsigned)ms;
+}
+static void ready_tex_age(IDirect3DDevice8 *dev)
+{
+    static ULONGLONG last, said;
+    static unsigned calls;
+    unsigned idle = ready_idle_ms();
+    ULONGLONG now;
+    int j, let_go = 0;
+
+    if ((++calls & 255) != 0)
+        return;
+    now = GetTickCount64();
+    if (now - last < 1000)
+        return;
+    last = now;
+    if (idle) {
+        IDirect3DBaseTexture8 *bound[4] = { NULL, NULL, NULL, NULL };
+        DWORD st;
+        for (st = 0; st < 4; st++) {
+            IDirect3DBaseTexture8 *cur = NULL;
+            if (SUCCEEDED(dev->lpVtbl->GetTexture(dev, st, &cur)) && cur) {
+                cur->lpVtbl->Release(cur);          /* GetTexture's reference */
+                bound[st] = cur;
+            }
+        }
+        for (j = 0; j < s_ready_tex_count && let_go < 64; j++) {
+            IDirect3DBaseTexture8 *t = (IDirect3DBaseTexture8 *)s_ready_tex[j].tex;
+            if (!t || now - s_ready_tex[j].used_ms < idle)
+                continue;
+            if (t == bound[0] || t == bound[1] || t == bound[2] || t == bound[3])
+                continue;
+            s_ready_tex[j].tex->lpVtbl->Release(s_ready_tex[j].tex);
+            s_ready_tex[j].tex = NULL;
+            ready_unlink(j);
+            s_ready_bytes -= s_ready_tex[j].est_bytes;
+            s_ready_tex[j].est_bytes = 0;
+            s_ready_tex[j].addr = 0;
+            s_ready_tex[j].used_ms = 0;          /* the first place taken again once the table is full */
+            s_ready_live--;
+            s_ready_aged++;
+            let_go++;
+        }
+    }
+    if (now - said >= 30000) {
+        said = now;
+        fprintf(stderr, "[TEX] %u textures held, about %llu MiB; %u let go so far (unused for %u s)\n",
+                s_ready_live, (unsigned long long)(s_ready_bytes >> 20), s_ready_aged, idle / 1000);
+    }
 }
 
 /* Bytes a compressed level occupies, or 0 if the format is not one. */
@@ -1283,6 +1346,7 @@ int pgraph_d3d11_set_texture_ready(uint32_t guest_addr, const void *data,
         dev->lpVtbl->SetTexture(dev, g_bind_stage, NULL);
         return 0;
     }
+    ready_tex_age(dev);
     {
         /* A surface the title drew into: its pixels are in the render target
          * it was given, not in guest memory. */
@@ -1372,9 +1436,13 @@ int pgraph_d3d11_set_texture_ready(uint32_t guest_addr, const void *data,
                     }
                 }
             }
-            if (s_ready_tex[slot].tex)
+            if (s_ready_tex[slot].tex) {
                 s_ready_tex[slot].tex->lpVtbl->Release(s_ready_tex[slot].tex);
+                s_ready_bytes -= s_ready_tex[slot].est_bytes;
+                s_ready_live--;
+            }
             s_ready_tex[slot].tex = NULL;
+            s_ready_tex[slot].est_bytes = 0;
             ready_unlink(slot);
             {
                 static unsigned evicted;
@@ -1401,6 +1469,14 @@ int pgraph_d3d11_set_texture_ready(uint32_t guest_addr, const void *data,
         s_ready_tex[slot].width  = width;
         s_ready_tex[slot].height = height;
         s_ready_tex[slot].tex    = tex;
+        {
+            uint64_t est = compressed ? bytes : (uint64_t)width * height * 4;
+            if (s_ready_tex[slot].levels > 1)
+                est += est / 3;
+            s_ready_tex[slot].est_bytes = est > 0xFFFFFFFFu ? 0xFFFFFFFFu : (uint32_t)est;
+            s_ready_bytes += s_ready_tex[slot].est_bytes;
+            s_ready_live++;
+        }
         s_ready_tex[slot].sig    = ready_tex_sig(data, bytes);
         s_ready_tex[slot].checked_ms = GetTickCount64();
         s_ready_tex[slot].used_ms = s_ready_tex[slot].checked_ms;
